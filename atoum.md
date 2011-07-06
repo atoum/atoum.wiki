@@ -93,4 +93,4 @@ Enfin, si vous souhaitez exécuter l'ensemble des tests du répertoire `src\vend
 
     # php vendor/mageekguy.atoum.phar -d src\vendor\aBundle\Tests\units
 
-
+Sauf mention contraire, le contenu de cette page est sous contrat [Creative Commons BY-NC-ND](http://creativecommons.org/licenses/by-nc-nd/2.0/fr/)
