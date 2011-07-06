@@ -1,4 +1,4 @@
-# Utiliser atoum avec Symfony 2
+# Utiliser *atoum* avec Symfony 2
 
 L'intégration d'*atoum* au sein d'un projet *Symfony 2* se fait très simplement en quelques étapes.  
 
