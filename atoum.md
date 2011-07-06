@@ -10,7 +10,7 @@ Il suffit pour cela que vous téléchargiez [son archive PHAR](http://downloads.
 
 Vos tests unitaires étant certainement en relation avec un *Bundle*, nommé par exemple `aBundle` il est logique de créer dans le répertoire de *Symfony 2* les répertoires `src\vendor\aBundle\Tests\Units`.
 
-## Étape 3 : Créer votre classe de test unitaire de base
+## Étape 3 : Créez votre classe de test unitaire de base
 
 Par défaut, *atoum* demande que vos classes de tests unitaires soient dans un espace de noms contenant `tests\units`, afin de pouvoir déduire le nom de la classe testée.  
 Or, suivant les conventions de codage de *Symfony 2*, vos classes de tests unitaires devraient se trouver dans un espace de noms contenant `Tests\Units`.  
@@ -53,7 +53,7 @@ Pour faire cela, il suffit de créer dans le répertoire `src\vendor\aBundle\Tes
 
 Évidemment, il faut remplacer dans le code ci-dessus l'espace de noms `vendor\aBundle` par l'espace de noms de votre *Bundle*.
 
-## Étape 4 : Créer votre classe de tests unitaires
+## Étape 4 : Créez votre classe de tests unitaires
 
 Vous disposez maintenant de tout ce qu'il faut pour créer votre première classe de tests unitaires au sein d'un projet utilisant *Symfony 2*.  
 Il vous suffit maintenant de vous rendre dans le répertoire `src\vendor\aBundle\Tests\Units` et de créer le répertoire correspondant à la nature ce ce que vous voulez tester, par exemple `Command` si vous souhaiter tester la classe `vendor\aBundle\Command\FooCommand`.  
