@@ -1,5 +1,3 @@
-# Utiliser *atoum* avec *Symfony 2*
-
 L'intégration d'*atoum* au sein d'un projet *Symfony 2* se fait très simplement en quelques minutes.  
 
 ## Étape 1 : Installez *atoum* au sein de *Symfony 2*
