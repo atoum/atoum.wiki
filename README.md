@@ -1,5 +1,7 @@
 # README en version française
 
+# *atoum*
+
 ## Un framework de tests unitaires pour PHP simple, moderne et intuitif !
 
 Tout comme SimpleTest ou PHPUnit, *atoum* est un framework de tests unitaires spécifique au langage [PHP](http://www.php.net).  
