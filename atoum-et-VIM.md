@@ -18,7 +18,7 @@ Il n'y a plus ensuite qu'à demander à [VIM](http://www.vim.org) l'installation
 
     :source %
 
-# Utilisation du plug-in *atoum* pour VIM
+## Utilisation du plug-in *atoum* pour VIM
 
 Pour utiliser le plug-in, *atoum* doit évidemment être installé et vous devez être en train d'éditer un fichier contenant une classe de tests unitaires basée sur *atoum*.  
 Une fois dans cette configuration, la commande suivante lancera l'exécution des tests :
