@@ -34,7 +34,7 @@ Pour mettre en place le *hook*, il vous faut donc créer le fichier `.git/hook/p
 
     ?>
 
-Le code ci-dessous suppose que vos tests unitaires sont dans des fichiers ayant l'extension `.php` et dans des répertoires dont le chemin contient `/Tests/Units/'.  
+Le code ci-dessous suppose que vos tests unitaires sont dans des fichiers ayant l'extension `.php` et dans des répertoires dont le chemin contient `/Tests/Units/`.  
 Si ce n'est pas votre cas, vous devrez modifier le script suivant votre contexte.
 
 ## Étape 2 : Ajout des droits d'exécution
