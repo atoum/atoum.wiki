@@ -55,6 +55,7 @@ Le code source d'*atoum* est également disponible via [son dépôt sur github](
 
 À l'aide de votre éditeur favori, créez le fichier `path/to/project/tests/units/helloWorld.php` et ajoutez-y le code suivant :
 
+```php
 	<?php
 
 	namespace vendor\project\tests\units;
@@ -79,6 +80,7 @@ Le code source d'*atoum* est également disponible via [son dépôt sur github](
 	}
 
 	?>
+```
 
 ### Étape 3 : Exécutez votre test en ligne de commande
 
@@ -95,6 +97,7 @@ Vous devez obtenir le résultat suivant, ou équivalent :
 
 À nouveau à l'aide de votre éditeur favori, créez le fichier `path/to/project/classes/helloWorld.php` et ajoutez-y le code suivant :
 
+```php
 	<?php
 
 	namespace vendor\project;
@@ -108,6 +111,7 @@ Vous devez obtenir le résultat suivant, ou équivalent :
 	}
 
 	?>
+```
 
 ### Étape 5 : Exécutez à nouveau votre test
 
@@ -130,6 +134,7 @@ Vous devez cette fois obtenir le résultat suivant, ou équivalent :
 
 ### Étape 6 : Complétez vos tests et recommencez le cycle à partir de l'étape 3
 
+```php
 	<?php
 
 	namespace vendor\project\tests\units;
@@ -155,6 +160,7 @@ Vous devez cette fois obtenir le résultat suivant, ou équivalent :
 	}
 
 	?>
+```
 
 ## Pour aller plus loin
 
