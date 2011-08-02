@@ -1,0 +1,1 @@
+* Un excellent [tutorial](http://www.croes.org/gerald/blog/testez-votre-code-avec-atoum/558/) par [Gérald Croës](http://www.croes.org/gerald/blog) pour débuter avec atoum.
