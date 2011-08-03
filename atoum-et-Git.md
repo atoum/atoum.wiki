@@ -12,27 +12,29 @@ L'installation d'un *hook de pré-commit* est très simple et se déroule en deu
 Lors de l'ajout de code à un dépôt, Git recherche le fichier `.git/hook/pre-commit` à la racine du dépôt et l'exécute s'il existe et qu'il dispose des droits nécessaires.  
 Pour mettre en place le *hook*, il vous faut donc créer le fichier `.git/hook/pre-commit` et y ajouter le code suivant :
 
-    #!/usr/bin/env php
-    <?php
+``` php
+#!/usr/bin/env php
+<?php
 
-    $_SERVER['_'] = '/usr/bin/php';
+$_SERVER['_'] = '/usr/bin/php';
 
-    exec('git diff --cached --name-only --diff-filter=ACMR | grep ".php"', $phpFiles);
+exec('git diff --cached --name-only --diff-filter=ACMR | grep ".php"', $phpFiles);
 
-    if ($phpFilesNumber = sizeof($phpFiles) > 0)
-    {
-      echo $phpFilesNumber . ' PHP files staged, launch all unit test...' . PHP_EOL;
+if ($phpFilesNumber = sizeof($phpFiles) > 0)
+{
+   echo $phpFilesNumber . ' PHP files staged, launch all unit test...' . PHP_EOL;
 
-      foreach (new \recursiveIteratorIterator(new \recursiveDirectoryIterator(__DIR__ . '/../../')) as $path => $file)
-      {
-        if (substr($path, -4) === '.php' && strpos($path, '/Tests/Units/') !== false)
-        {
-          require_once $path;
-        }
-      }
-    }
+   foreach (new \recursiveIteratorIterator(new \recursiveDirectoryIterator(__DIR__ . '/../../')) as $path => $file)
+   {
+     if (substr($path, -4) === '.php' && strpos($path, '/Tests/Units/') !== false)
+     {
+       require_once $path;
+     }
+   }
+}
 
-    ?>
+?>
+```
 
 Le code ci-dessous suppose que vos tests unitaires sont dans des fichiers ayant l'extension `.php` et dans des répertoires dont le chemin contient `/Tests/Units/`.  
 Si ce n'est pas votre cas, vous devrez modifier le script suivant votre contexte.
