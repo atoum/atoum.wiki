@@ -16,6 +16,7 @@ Il faut donc dériver la classe de test unitaire de base d'*atoum* afin de suivr
 De plus, il est nécessaire de mettre en place l'auto-chargement de classes de *Symfony 2* afin que vous n'ayez pas besoin d'inclure manuellement les fichiers contenant les classes testées.
 Pour faire cela, il suffit de créer dans le répertoire `src\vendor\aBundle\Tests\Units` créé précédement un  fichier nommé `Test.php` contenant le code suivant :
 
+``` php
     <?php
 
     namespace vendor\aBundle\Tests\Units;
@@ -48,6 +49,7 @@ Pour faire cela, il suffit de créer dans le répertoire `src\vendor\aBundle\Tes
     }
 
     ?>
+```
 
 Évidemment, il faut remplacer dans le code ci-dessus l'espace de noms `vendor\aBundle` par l'espace de noms de votre *Bundle*.
 
@@ -57,6 +59,7 @@ Vous disposez maintenant de tout ce qu'il faut pour créer votre première class
 Il vous suffit maintenant de vous rendre dans le répertoire `src\vendor\aBundle\Tests\Units` et de créer le répertoire correspondant à la nature ce ce que vous voulez tester, par exemple `Command` si vous souhaiter tester la classe `vendor\aBundle\Command\FooCommand`.  
 Ensuite, il ne reste plus qu'à créer dans ce répertoire le fichier `FooCommand.php` et d'y mettre le code suivante :
 
+``` php
     <?php
 
     namespace vendor\aBundle\Tests\Units\Command;
@@ -73,6 +76,7 @@ Ensuite, il ne reste plus qu'à créer dans ce répertoire le fichier `FooComman
     }
 
     ?>
+```
 
 Encore une fois, il faut remplacer dans le code ci-dessus l'espace de noms `vendor\aBundle` par l'espace de noms de votre *Bundle*.
 
