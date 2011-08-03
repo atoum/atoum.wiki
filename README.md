@@ -56,30 +56,30 @@ Le code source d'*atoum* est également disponible via [son dépôt sur github](
 À l'aide de votre éditeur favori, créez le fichier `path/to/project/tests/units/helloWorld.php` et ajoutez-y le code suivant :
 
 ```php
-	<?php
+<?php
 
-	namespace vendor\project\tests\units;
+namespace vendor\project\tests\units;
 
-	require_once 'path/to/mageekguy.atoum.phar';
+require_once 'path/to/mageekguy.atoum.phar';
 
-	include_once 'path/to/project/classes/helloWorld.php';
+include_once 'path/to/project/classes/helloWorld.php';
 
-	use mageekguy\atoum;
-	use vendor\project;
+use mageekguy\atoum;
+use vendor\project;
 
-	class helloWorld extends atoum\test
-	{
-		public function testSay()
-		{
-			$helloWorld = new project\helloWorld();
+class helloWorld extends atoum\test
+{
+   public function testSay()
+   {
+      $helloWorld = new project\helloWorld();
 
-			$this->assert
-				->string($helloWorld->say())->isEqualTo('Hello World !')
-			;
-		}
-	}
+      $this->assert
+         ->string($helloWorld->say())->isEqualTo('Hello World !')
+      ;
+   }
+}
 
-	?>
+?>
 ```
 
 ### Étape 3 : Exécutez votre test en ligne de commande
@@ -98,19 +98,19 @@ Vous devez obtenir le résultat suivant, ou équivalent :
 À nouveau à l'aide de votre éditeur favori, créez le fichier `path/to/project/classes/helloWorld.php` et ajoutez-y le code suivant :
 
 ```php
-	<?php
+<?php
 
-	namespace vendor\project;
+namespace vendor\project;
 
-	class helloWorld
-	{
-		public function say()
-		{
-			return 'Hello World !';
-		}
-	}
+class helloWorld
+{
+   public function say()
+   {
+      return 'Hello World !';
+   }
+}
 
-	?>
+?>
 ```
 
 ### Étape 5 : Exécutez à nouveau votre test
@@ -135,31 +135,31 @@ Vous devez cette fois obtenir le résultat suivant, ou équivalent :
 ### Étape 6 : Complétez vos tests et recommencez le cycle à partir de l'étape 3
 
 ```php
-	<?php
+<?php
 
-	namespace vendor\project\tests\units;
+namespace vendor\project\tests\units;
 
-	require_once 'path/to/mageekguy.atoum.phar';
+require_once 'path/to/mageekguy.atoum.phar';
 
-	include_once 'path/to/project/classes/helloWorld.php';
+include_once 'path/to/project/classes/helloWorld.php';
 
-	use mageekguy\atoum;
-	use vendor\project;
+use mageekguy\atoum;
+use vendor\project;
 
-	class helloWorld extends atoum\test
-	{
-		public function test__construct()
-		{
-			$helloWorld = new project\helloWorld();
+class helloWorld extends atoum\test
+{
+   public function test__construct()
+   {
+      $helloWorld = new project\helloWorld();
 
-			$this->assert
-				->string($helloWorld->say())->isEqualTo('Hello !')
-				->string($helloWorld->say($name = 'Frédéric Hardy'))->isEqualTo('Hello ' . $name . ' !')
-			;
-		}
-	}
+      $this->assert
+         ->string($helloWorld->say())->isEqualTo('Hello !')
+         ->string($helloWorld->say($name = 'Frédéric Hardy'))->isEqualTo('Hello ' . $name . ' !')
+      ;
+   }
+}
 
-	?>
+?>
 ```
 
 ## Pour aller plus loin
