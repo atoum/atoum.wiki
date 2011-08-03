@@ -60,22 +60,22 @@ Il vous suffit maintenant de vous rendre dans le répertoire `src\vendor\aBundle
 Ensuite, il ne reste plus qu'à créer dans ce répertoire le fichier `FooCommand.php` et d'y mettre le code suivante :
 
 ``` php
-    <?php
+<?php
 
-    namespace vendor\aBundle\Tests\Units\Command;
+namespace vendor\aBundle\Tests\Units\Command;
 
-    require_once '../Test.php';
+require_once '../Test.php';
 
-    use vendor\aBundle\Tests\Units;
+use vendor\aBundle\Tests\Units;
 
-    class ClearCacheCommand extends Units\Test
-    {
-        protected function testBar()
-        {
-        }
-    }
+class ClearCacheCommand extends Units\Test
+{
+   protected function testBar()
+   {
+   }
+}
 
-    ?>
+?>
 ```
 
 Encore une fois, il faut remplacer dans le code ci-dessus l'espace de noms `vendor\aBundle` par l'espace de noms de votre *Bundle*.
