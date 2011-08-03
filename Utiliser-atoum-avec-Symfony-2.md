@@ -17,38 +17,38 @@ De plus, il est nécessaire de mettre en place l'auto-chargement de classes de *
 Pour faire cela, il suffit de créer dans le répertoire `src\vendor\aBundle\Tests\Units` créé précédement un  fichier nommé `Test.php` contenant le code suivant :
 
 ``` php
-    <?php
+<?php
 
-    namespace vendor\aBundle\Tests\Units;
+namespace vendor\aBundle\Tests\Units;
 
-    require_once __DIR__ . '/../../../../../vendor/symfony/src/Symfony/Component/ClassLoader/UniversalClassLoader.php';
+require_once __DIR__ . '/../../../../../vendor/symfony/src/Symfony/Component/ClassLoader/UniversalClassLoader.php';
 
-    $loader = new \Symfony\Component\ClassLoader\UniversalClassLoader();
+$loader = new \Symfony\Component\ClassLoader\UniversalClassLoader();
 
-    $loader->registerNamespaces(
-      array(
-        'Symfony' => __DIR__.'/../../../../../vendor/symfony/src',
-        'vendor\aBundle' => __DIR__ . '/../../../../../src'
-      )
-    );
+$loader->registerNamespaces(
+   array(
+     'Symfony' => __DIR__.'/../../../../../vendor/symfony/src',
+     'vendor\aBundle' => __DIR__ . '/../../../../../src'
+   )
+);
 
-    $loader->register();
+$loader->register();
 
-    use mageekguy\atoum;
+use mageekguy\atoum;
 
-    require_once __DIR__ . '/../../../../../vendor/mageekguy.atoum.phar';
+require_once __DIR__ . '/../../../../../vendor/mageekguy.atoum.phar';
 
-    abstract class Test extends atoum\test
-    {
-      public function __construct(score $score = null, locale $locale = null, adapter $adapter = null)
-      {
-        $this->setTestsSubNamespace('Tests\Units');
+abstract class Test extends atoum\test
+{
+   public function __construct(score $score = null, locale $locale = null, adapter $adapter = null)
+   {
+      $this->setTestsSubNamespace('Tests\Units');
 
-        parent::__construct($score, $locale, $adapter);
-      }
-    }
+      parent::__construct($score, $locale, $adapter);
+   }
+}
 
-    ?>
+?>
 ```
 
 Évidemment, il faut remplacer dans le code ci-dessus l'espace de noms `vendor\aBundle` par l'espace de noms de votre *Bundle*.
