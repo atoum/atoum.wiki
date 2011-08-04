@@ -1,4 +1,4 @@
-Il est trés simple d'intégrer les résultats de tests *atoum* à [Jenkins](http://jenkins-ci.org/) (ou [Hudson](http://hudson-ci.org/)) en tant que résultats xUnit.
+Il est très simple d'intégrer les résultats de tests *atoum* à [Jenkins](http://jenkins-ci.org/) (ou [Hudson](http://hudson-ci.org/)) en tant que résultats xUnit.
 
 
 ## Étape 1 : Ajout d'un rapport de type xUnit dans la configuration *atoum*
@@ -84,9 +84,11 @@ Il faut maintenant les lancer comme ceci :
 
 Il existe pour cela plusieurs possibilités selon votre type de build : 
 
-+ Lancer directement des commandes shell, dans ce cas là, il faut juste mettre la commande précédente ;
+### Lancer directement des commandes shell
+Dans ce cas là, il faut juste mettre la commande précédente
 
-+ Utiliser un build ant, il suffit de rajouter une task de type exec à votre fichier de build :
+### Utiliser un build ant
+Il suffit de rajouter une task de type exec à votre fichier de build :
 
 ``` xml
 <target name="unitTests">
@@ -101,4 +103,4 @@ Il semblerait que dans le cadre de l'exécution via ant, il soit nécessaire de 
 
 ## Étape 3 : Publier le rapport avec [Jenkins](http://jenkins-ci.org/) (ou [Hudson](http://hudson-ci.org/))
 
-Il suffit tout simplement d'activer la publication de rapport JUnit ou xUnit (en fonction du plugin utilisé) et de lui faire chercher le fichier généré par *atoum*.
+Il suffit tout simplement d'activer la publication de rapport JUnit ou xUnit (en fonction du plug-in utilisé) et de lui faire chercher le fichier généré par *atoum*.
