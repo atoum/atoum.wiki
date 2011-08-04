@@ -87,7 +87,7 @@ Il existe pour cela plusieurs possibilités selon votre type de build :
 ### Lancer directement des commandes shell
 Dans ce cas là, il faut juste mettre la commande précédente
 
-### Utiliser un build ant
+### Utiliser un build [ant](http://ant.apache.org/)
 Il suffit de rajouter une task de type exec à votre fichier de build :
 
 ``` xml
@@ -99,7 +99,7 @@ Il suffit de rajouter une task de type exec à votre fichier de build :
 ```
 
 Vous noterez l'ajout du paramètre `-p /path/to/php` qui permet de préciser où se trouve l'executable de php.
-Il semblerait que dans le cadre de l'exécution via ant, il soit nécessaire de le préciser pour que cela fonctionne bien.
+Il semblerait que dans le cadre de l'exécution via [ant](http://ant.apache.org/), il soit nécessaire de le préciser pour que cela fonctionne bien.
 
 ## Étape 3 : Publier le rapport avec [Jenkins](http://jenkins-ci.org/) (ou [Hudson](http://hudson-ci.org/))
 
