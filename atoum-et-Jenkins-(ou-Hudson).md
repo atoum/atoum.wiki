@@ -48,6 +48,9 @@ atoum\scripts\runner::getAutorunner()->getRunner()->addReport($cliReport)->addRe
 Il faut ensuite ajouter le `writer` qui permettra l'écriture du rapport `xUnit` dans le fichier de votre choix :
 
 ``` php
+/*
+ * Xunit writer
+ */
 $writer = new atoum\writers\file('/path/to/the/file/you/will/generate/atoum.xml');
 $xunit->addWriter($writer);
 ```
