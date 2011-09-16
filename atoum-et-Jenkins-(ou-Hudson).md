@@ -42,7 +42,7 @@ Pour cela, il faut commencer par créer le rapport correspondant et l'ajouter à
  * Xunit report
  */
 $xunit = new atoum\reports\asynchronous\xunit();
-atoum\scripts\runner::getAutorunner()->getRunner()->addReport($cliReport)->addReport($xunit);
+atoum\scripts\runner::getAutorunner()->getRunner()->addReport($xunit);
 ```
 
 Il faut ensuite ajouter le `writer` qui permettra l'écriture du rapport `xUnit` dans le fichier de votre choix :
