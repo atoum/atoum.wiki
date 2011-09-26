@@ -16,7 +16,7 @@ Pour mettre en place le *hook*, il vous faut donc créer le fichier `.git/hook/p
 #!/usr/bin/env php
 <?php
 
-$_SERVER['_'] = `/usr/bin/env php`;
+$_SERVER['_'] = '/usr/bin/php';
 
 exec('git diff --cached --name-only --diff-filter=ACMR | grep ".php"', $phpFiles);
 
