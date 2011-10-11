@@ -25,7 +25,8 @@ class foo extends atoum\test
 ?>
 ```
 
-De la même manière, il est également possible de tagger les méthodes de test, afin de compléter ceux définis au niveau de la classe.
+De la même manière, il est également possible de tagger les méthodes de test.  
+Attention cependant, les tags définis au niveau d'une méthode prennent le pas sur ceux définis au niveau de la classe.
 
 ``` php
 <?php
