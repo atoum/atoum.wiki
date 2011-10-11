@@ -25,6 +25,31 @@ class foo extends atoum\test
 ?>
 ```
 
+De la même manière, il est également possible de tagger les méthodes de test, afin de compléter ceux définis au niveau de la classe.
+
+``` php
+<?php
+
+namespace vendor\project\tests\units;
+
+require_once __DIR__ . '/mageekguy.atoum.phar';
+
+use mageekguy\atoum;
+
+class foo extends atoum\test
+{
+   /**
+   @tags thisIsOneMethodTag thisIsTwoMethodTag thisIsThreeMethodTag
+   */
+   public function testBar()
+   {
+      /* ... */
+   }
+}
+
+?>
+```
+
 Une fois les tags nécessaires définis, il n'y a plus qu'à exécuter les tests avec le ou les tags adéquates à l'aide de l'option `--tags`, ou `-t` dans sa version courte.  
 Si vous souhaitez exécuter directement votre fichier de test, la syntaxe est la suivante :
 
@@ -54,4 +79,4 @@ Enfin, si vous utilisez les sources de *atoum*, la syntaxe sera la suivante :
 # php mageekguy.atoum.phar -t thisIsOneTag thisIsThreeTag -d /path/to/tests/directory
 ```
 
-Dans ce dernier cas, les classes de tests contenues dans le répertoire `/path/to/tests/directory` et ayant été taggés soit avec `thisIsOneTag`, soit avec `thisIsThreeTag`, seront les seules à être exécutées.
+Dans ce dernier cas, les classes de tests contenues dans le répertoire `/path/to/tests/directory` et ayant été taggés soit avec `thisIsOneTag`, soit avec `thisIsThreeTag`, seront les seules à être exécutées.  
