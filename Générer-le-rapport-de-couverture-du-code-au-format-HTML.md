@@ -3,7 +3,7 @@ Si le taux de couverture est de 100%, *atoum* se contente de l'indiquer, et dans
 
 ```
 # php tests/units/classes/template.php 
-> atoum version DEVELOPMENT by Fr&eacute;d&eacute;ric Hardy (/Users/fch/Atoum)
+> atoum version DEVELOPMENT by Frederic Hardy (/Users/fch/Atoum)
 > PHP path: /usr/local/bin/php
 > PHP version:
 => PHP 5.3.8 (cli) (built: Sep 21 2011 23:14:37)
