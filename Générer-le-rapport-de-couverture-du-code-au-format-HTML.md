@@ -1,4 +1,4 @@
-Par défaut, si [PHP](http://www.php.net) dispose de l'extension [Xdebug](http://xdebug.org), *atoum* indique en ligne de commande le taux de couverture du code par les tests qui venant d'être exécutés.  
+Par défaut, si [PHP](http://www.php.net) dispose de l'extension [Xdebug](http://xdebug.org), *atoum* indique en ligne de commande le taux de couverture du code par les tests venant d'être exécutés.  
 Si le taux de couverture est de 100%, *atoum* se contente de l'indiquer, et dans le cas contraire, il affiche le taux de couverture globale ainsi que celui de chaque méthode de la classe testée sous la forme la forme d'un pourcentage.
 
 ```
@@ -36,18 +36,19 @@ Il suffit pour cela de saisir en ligne de commande l'instruction suivante :
 # php mageekguy.atoum.phar -er /path/to/destination/directory
 ```
 
-Une fois cela effectué, vous devriez avoir dans le répertoire `/path/to/destination/directory`un répertoire nommé `resources/configurations/runner`.  
-Ce dernier contient un modèle de fichier de configuration pour *atoum* nommé `coverage.php.dist` qu'il faut copier par exemple sous le nom `coverage.php`.  
-Il faut ensuite l'éditer pour modifier  le répertoire dans lequel les fichiers HTML devront être générés ainsi que l'URL à partir de laquelle le rapport devra être accessible :
+Une fois cela effectué, vous devriez avoir dans le répertoire `/path/to/destination/directory` un répertoire nommé `resources/configurations/runner`.  
+Si vous n'utilisez pas l'archive PHAR de *atoum* mais directement ses sources, ce répertoire est directement accessible depuis sa racine.
+Il contient, entre autre chose intéressante, un modèle de fichier de configuration pour *atoum* nommé `coverage.php.dist` qu'il vous faudra copier à l'emplacement de votre choix, par exemple sous le nom `coverage.php`.  
+Une fois la copie réalisée, il n'y a plus qu'à la modifier à l'aide de l'éditeur de votre choix afin de définir le répertoire dans lequel les fichiers HTML devront être générés ainsi que l'URL à partir de laquelle le rapport devra être accessible :
 
 ```
 $coverageField = new atoum\report\fields\runner\coverage\html('atoum', '/path/to/destination/directory');
 $coverageField->setRootUrl('http://url/of/web/site');
 ```
 
-Il est également possible de modifier le titre du rapport à l'aide du premier argument du constructeur de la classe `mageekguy\atoum\report\fields\runner\coverage\html`.
+Il est à noter qu'il est également possible de modifier le titre du rapport à l'aide du premier argument du constructeur de la classe `mageekguy\atoum\report\fields\runner\coverage\html`.
 
-Une fois cela effectué, il n'y a plus qu'à utiliser le fichier de configuration lors de l'exécution des tests, de la manière suivante :
+Une fois tout cela effectué, il n'y a plus qu'à utiliser le fichier de configuration lors de l'exécution des tests, de la manière suivante :
 
 ```
 # php mageekguy.atoum.phar -c path/to/coverage.php -d path/to/tests/directory
@@ -56,3 +57,6 @@ Une fois cela effectué, il n'y a plus qu'à utiliser le fichier de configuratio
 Une fois les tests exécutés, *atoum* générera alors le rapport de couverture du code au format HTML dans le répertoire que vous aurez défini précédemment, et il sera lisible à l'aide du navigateur de votre choix.
 
 ![Rapport de couverture de code HTML](http://medias.mageekbox.net/atoum/wiki/codeCoverage.png)
+
+Attention cependant, le calcul du taux de couverture du code par les tests ainsi que la génération du rapport correspondant peuvent ralentir de manière notable l'exécution des tests.  
+Il peut être alors intéressant de ne pas utiliser systématiquement le fichier de configuration correspondant, ou bien de les désactiver temporairement à l'aide de l'argument `-ncc`.
