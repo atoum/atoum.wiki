@@ -180,7 +180,6 @@ class bankAccount extends atoum\test
 
 Une fois le comportement du bouchon défini, il faut vérifier qu'il est utilisé correctement par la méthode testée, et pour cela, *atoum* dispose d'assertions dédiées :
 
-
 ```php
 <?php
 
@@ -217,3 +216,38 @@ class bankAccount extends atoum\test
 
 Le code précédent permet de vérifier que la méthode `\mock\vendor\project\database\client::query()` est bien appelée une seule fois par la méthode `\vendor\project\bank\account::getOperations()` grâce à l'assertion `once()`.  
 Il est également possible de vérifier si une méthode n'a jamais été appelée, ou bien si elle a été appelée au moins une fois ou un nombre précis de fois, respectivement à l'aide des assertions `never()`, `atLeastOnce()` et `exactly()`.  
+De plus, l'utilisateur a la possibilité de combiner ces assertions avec l'assertion `withArguments()` afin de valider le fait qu'une méthode a bien été appelé avec les bons arguments :
+
+```php
+<?php
+
+namespace vendor\project\tests\units;
+
+use
+   mageekguy\atoum,
+   vendor\project,
+   mock\vendor\project as mock
+;
+
+require __DIR__ . '/mageekguy.atoum.phar';
+
+class bankAccount extends atoum\test
+{
+   public function testGetOperations()
+   {
+      $this->mock('vendor\project\database\client');
+      $databaseClient = new mock\database\client();
+      $databaseClient->getMockController()->connect = function() {};
+      $databaseClient->getMockController()->query = array();
+
+      $bankAccount = new \vendor\project\bank\account();
+      $this->assert
+         ->array($bankAccount->getOperation($databaseClient))->isEmpty()
+         ->mock($databaseClient)
+            ->call('query')->withArguments('SELECT * from operations')->once()
+      ;
+   }
+}
+
+?>
+```
