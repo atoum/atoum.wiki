@@ -1,0 +1,139 @@
+*atoum* dispose d'un système de bouchonnage puissant et simple à mettre en œuvre.  
+Pour créer un bouchon, il faut commencer par créer sa classe à l'aide de la méthode `mageekguy\atoum\test::mock()`, de la manière suivante :
+
+```php
+<?php
+
+namespace vendor\project\tests\units;
+
+use
+   mageekguy\atoum,
+   vendor\project
+;
+
+require __DIR__ . '/mageekguy.atoum.phar';
+
+class bankAccount extends atoum\test
+{
+   public function testGetOperations()
+   {
+      $this->mock('vendor\project\database\client');
+   }
+}
+
+?>
+```
+
+Par défaut, la méthode `mageekguy\atoum\test::mock()` crée une classe portant le même nom que la classe devant servir au bouchonnage, mais dans l'espace de nommage `\mock`, et le code précédent a donc provoquer la définition de la classe `\mock\vendor\project\database\client`.  
+Il est possible de modifier ce comportement en indiquant l'espace de nommage désiré pour la classe de bouchonnage via le second argument de `mageekguy\atoum\test::mock()` :
+
+```php
+<?php
+
+namespace vendor\project\tests\units;
+
+use
+   mageekguy\atoum,
+   vendor\project
+;
+
+require __DIR__ . '/mageekguy.atoum.phar';
+
+class bankAccount extends atoum\test
+{
+   public function testGetOperations()
+   {
+      $this->mock('vendor\project\database\client', '\database');
+   }
+}
+
+?>
+```
+
+Ainsi, le code précédent permet la création de la classe de bouchonnage `\database\client`.   
+De plus, `mageekguy\atoum\test::mock()` accepte également un troisième argument qui permet de définir le nom de la classe de bouchonnage.  
+Pour créer la classe `\database\mockedClient` à partir de la classe `\vendor\project\database\client`, il suffit donc d'utiliser le code suivant :
+
+```php
+<?php
+
+namespace vendor\project\tests\units;
+
+use
+   mageekguy\atoum,
+   vendor\project
+;
+
+require __DIR__ . '/mageekguy.atoum.phar';
+
+class bankAccount extends atoum\test
+{
+   public function testGetOperations()
+   {
+      $this->mock('vendor\project\database\client', '\database', 'mockedClient');
+   }
+}
+
+?>
+```
+
+Une fois la classe de bouchonnage définie via `mageekguy\atoum\test::mock()`, il n'y a plus qu'à en créer une instance très classiquement à l'aide de l'opérateur `new` :
+
+```php
+<?php
+
+namespace vendor\project\tests\units;
+
+use
+   mageekguy\atoum,
+   vendor\project
+;
+
+require __DIR__ . '/mageekguy.atoum.phar';
+
+class bankAccount extends atoum\test
+{
+   public function testGetOperations()
+   {
+      $this->mock('vendor\project\database\client');
+      $databaseClient = new \mock\vendor\project\database\client();
+   }
+}
+
+?>
+```
+
+Par défaut, une instance d'une classe bouchonnée se comporte exactement comme une instance de la classe à partir de laquelle le bouchon a été créé.  
+Dans notre cas, l'instance `$databaseClient` de la classe `\mock\vendor\project\database\client` se comporte donc pour l'instant tout comme une instance de la classe `\vendor\project\database\client`.  
+Pour modifier son comportement, il faut passer par son contrôleur à l'aide de la méthode `\mock\vendor\project\database\client::getMockController()` :
+
+```php
+<?php
+
+namespace vendor\project\tests\units;
+
+use
+   mageekguy\atoum,
+   vendor\project
+;
+
+require __DIR__ . '/mageekguy.atoum.phar';
+
+class bankAccount extends atoum\test
+{
+   public function testGetOperations()
+   {
+      $this->mock('vendor\project\database\client');
+      $databaseClient = new \mock\vendor\project\database\client();
+      $databaseClient->getMockController()->connect = function() {};
+      $databaseClient->getMockController()->query = array();
+   }
+}
+
+?>
+```
+
+Le code précédent permet de définir le comportement des méthodes `\mock\vendor\project\database\client::connect()` et `\mock\vendor\project\database\client::query()`.  
+Le bouchon devant permettre d'exécuter les tests indépendamment de toute base de données, la méthode `\mock\vendor\project\database\client::connect()` est surchargée avec une fonction anonyme qui ne fait rien.  
+Il aurait été également possible d'obtenir le même comportement à l'aide de la syntaxe `$databaseClient->getMockController()->connect = null;` mais le fait d'utiliser une fonction anonyme explicitement rend le test plus lisible.
+La méthode `\mock\vendor\project\database\client::query()` est quand à elle surchargée via le contrôleur afin qu'elle renvoie systématiquement un tableau vide.  
