@@ -214,3 +214,5 @@ class bankAccount extends atoum\test
 
 ?>
 ```
+
+Le code précédent permet de vérifier que la méthode `\mock\vendor\project\database\client::query()` est bien appelée une seule fois avec l'argument `'SELECT * FROM operations'`.
