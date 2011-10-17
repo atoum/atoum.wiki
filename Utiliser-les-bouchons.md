@@ -207,7 +207,7 @@ class bankAccount extends atoum\test
       $this->assert
          ->array($bankAccount->getOperation($databaseClient))->isEmpty()
          ->mock($databaseClient)
-            ->call('query')->withArguments('SELECT * FROM operations')->once()
+            ->call('query')->once()
       ;
    }
 }
@@ -215,4 +215,5 @@ class bankAccount extends atoum\test
 ?>
 ```
 
-Le code précédent permet de vérifier que la méthode `\mock\vendor\project\database\client::query()` est bien appelée une seule fois avec l'argument `'SELECT * FROM operations'`.
+Le code précédent permet de vérifier que la méthode `\mock\vendor\project\database\client::query()` est bien appelée une seule fois par la méthode `\vendor\project\bank\account::getOperations()`.  
+Il est également possible de vérifier si une méthode n'a jamais été appelée, ou bien si elle a été appelée au moins une fois ou un nombre précis de fois, respectivement à l'aide des assertions `never()`, `atLeastOnce()` et `exactly()`.  
