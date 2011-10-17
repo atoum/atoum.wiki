@@ -138,5 +138,5 @@ class bankAccount extends atoum\test
 
 Le code précédent permet de définir le comportement des méthodes `\mock\vendor\project\database\client::connect()` et `\mock\vendor\project\database\client::query()`.  
 Le bouchon devant permettre d'exécuter les tests indépendamment de toute base de données, la méthode `\mock\vendor\project\database\client::connect()` est surchargée avec une fonction anonyme qui ne fait rien.  
-Il aurait été également possible d'obtenir le même comportement à l'aide de la syntaxe `$databaseClient->getMockController()->connect = null;` mais le fait d'utiliser une fonction anonyme explicitement rend le test plus lisible.
+Il aurait été également possible d'obtenir le même comportement à l'aide de la syntaxe `$databaseClient->getMockController()->connect = null;` mais le fait d'utiliser une fonction anonyme explicitement rend le test plus lisible.  
 La méthode `\mock\vendor\project\database\client::query()` est quand à elle surchargée via le contrôleur afin qu'elle renvoie systématiquement un tableau vide.  
