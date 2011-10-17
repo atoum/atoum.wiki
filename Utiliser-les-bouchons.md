@@ -77,7 +77,8 @@ class bankAccount extends atoum\test
 ?>
 ```
 
-Une fois la classe de bouchonnage définie via `mageekguy\atoum\test::mock()`, il n'y a plus qu'à en créer une instance très classiquement à l'aide de l'opérateur `new` :
+Une fois la classe de bouchonnage définie via `mageekguy\atoum\test::mock()`, il n'y a plus qu'à en créer une instance très classiquement à l'aide de l'opérateur `new`.  
+Afin de faciliter la rédaction des tests, il peut être pertinent de créer un alias de l'espace de nommage `mock\vendor\project`à l'aide du mot-clef `use` :
 
 ```php
 <?php
@@ -86,7 +87,8 @@ namespace vendor\project\tests\units;
 
 use
    mageekguy\atoum,
-   vendor\project
+   vendor\project,
+   mock\vendor\project as mock
 ;
 
 require __DIR__ . '/mageekguy.atoum.phar';
@@ -96,7 +98,7 @@ class bankAccount extends atoum\test
    public function testGetOperations()
    {
       $this->mock('vendor\project\database\client');
-      $databaseClient = new \mock\vendor\project\database\client();
+      $databaseClient = new mock\database\client();
    }
 }
 
@@ -114,7 +116,8 @@ namespace vendor\project\tests\units;
 
 use
    mageekguy\atoum,
-   vendor\project
+   vendor\project,
+   mock\vendor\project as mock
 ;
 
 require __DIR__ . '/mageekguy.atoum.phar';
@@ -124,7 +127,7 @@ class bankAccount extends atoum\test
    public function testGetOperations()
    {
       $this->mock('vendor\project\database\client');
-      $databaseClient = new \mock\vendor\project\database\client();
+      $databaseClient = new mock\database\client();
       $databaseClient->getMockController()->connect = function() {};
       $databaseClient->getMockController()->query = array();
    }
