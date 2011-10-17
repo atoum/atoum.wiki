@@ -215,5 +215,5 @@ class bankAccount extends atoum\test
 ?>
 ```
 
-Le code précédent permet de vérifier que la méthode `\mock\vendor\project\database\client::query()` est bien appelée une seule fois par la méthode `\vendor\project\bank\account::getOperations()`.  
+Le code précédent permet de vérifier que la méthode `\mock\vendor\project\database\client::query()` est bien appelée une seule fois par la méthode `\vendor\project\bank\account::getOperations()` grâce à l'assertion `once()`.  
 Il est également possible de vérifier si une méthode n'a jamais été appelée, ou bien si elle a été appelée au moins une fois ou un nombre précis de fois, respectivement à l'aide des assertions `never()`, `atLeastOnce()` et `exactly()`.  
