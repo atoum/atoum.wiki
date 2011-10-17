@@ -179,6 +179,7 @@ class bankAccount extends atoum\test
 ?>
 ```
 
+En résumé, il est possible de substituer implicitement ou explicitement au code de toutes les méthodes d'une classe de bouchonnage une fonction anonyme ou une fermeture lexicale.   
 Une fois le comportement du bouchon défini, il faut vérifier qu'il est utilisé correctement par la méthode testée, et pour cela, *atoum* dispose d'assertions dédiées :
 
 ```php
@@ -252,3 +253,5 @@ class bankAccount extends atoum\test
 
 ?>
 ```
+
+Cette documentation est en cours de rédaction, si vous souhaitez en apprendre plus au sujet des bouchons de *atoum* en attendant sa finalisation, nous vous invitons à étudier les [tests unitaires](https://github.com/mageekguy/atoum/tree/master/tests/units/classes) de *atoum*.
