@@ -178,3 +178,39 @@ class bankAccount extends atoum\test
 ?>
 ```
 
+Une fois le comportement du bouchon défini, il faut vérifier qu'il est utilisé correctement par la méthode testée, et pour cela, *atoum* dispose d'assertions dédiées :
+
+
+```php
+<?php
+
+namespace vendor\project\tests\units;
+
+use
+   mageekguy\atoum,
+   vendor\project,
+   mock\vendor\project as mock
+;
+
+require __DIR__ . '/mageekguy.atoum.phar';
+
+class bankAccount extends atoum\test
+{
+   public function testGetOperations()
+   {
+      $this->mock('vendor\project\database\client');
+      $databaseClient = new mock\database\client();
+      $databaseClient->getMockController()->connect = function() {};
+      $databaseClient->getMockController()->query = array();
+
+      $bankAccount = new \vendor\project\bank\account();
+      $this->assert
+         ->array($bankAccount->getOperation($databaseClient))->isEmpty()
+         ->mock($databaseClient)
+            ->call('query')->withArguments('SELECT * FROM operations')->once()
+      ;
+   }
+}
+
+?>
+```
