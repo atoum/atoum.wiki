@@ -140,3 +140,41 @@ Le code précédent permet de définir le comportement des méthodes `\mock\vend
 Le bouchon devant permettre d'exécuter les tests indépendamment de toute base de données, la méthode `\mock\vendor\project\database\client::connect()` est surchargée avec une fonction anonyme qui ne fait rien.  
 Il aurait été également possible d'obtenir le même comportement à l'aide de la syntaxe `$databaseClient->getMockController()->connect = null;` mais le fait d'utiliser une fonction anonyme explicitement rend le test plus lisible.  
 La méthode `\mock\vendor\project\database\client::query()` est quand à elle surchargée via le contrôleur afin qu'elle renvoie systématiquement un tableau vide.  
+Évidemment, il est possible de définir un comportement plus complexe pour une méthode à l'aide d'une fonction anonyme ou d'une fermeture lexicale :
+
+```php
+<?php
+
+namespace vendor\project\tests\units;
+
+use
+   mageekguy\atoum,
+   vendor\project,
+   mock\vendor\project as mock
+;
+
+require __DIR__ . '/mageekguy.atoum.phar';
+
+class bankAccount extends atoum\test
+{
+   public function testGetOperations()
+   {
+      $this->mock('vendor\project\database\client');
+      $databaseClient = new mock\database\client();
+      $databaseClient->getMockController()->connect = function() {};
+      $databaseClient->getMockController()->query = function($query) use (& $record) {
+         switch ($query)
+         {
+            case 'SELECT * FROM foo WHERE bar = \'bar\'':
+               return $records;
+
+            default:
+               return array();
+         }
+      };
+   }
+}
+
+?>
+```
+
