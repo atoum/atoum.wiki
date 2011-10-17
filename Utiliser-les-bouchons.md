@@ -254,4 +254,5 @@ class bankAccount extends atoum\test
 ?>
 ```
 
-Cette documentation est en cours de rédaction, si vous souhaitez en apprendre plus au sujet des bouchons de *atoum* en attendant sa finalisation, nous vous invitons à étudier les [tests unitaires](https://github.com/mageekguy/atoum/tree/master/tests/units/classes) de *atoum*.
+Cette documentation est en cours de rédaction, si vous souhaitez en apprendre plus au sujet des bouchons de *atoum* en attendant sa finalisation, nous vous invitons à étudier les [tests unitaires](https://github.com/mageekguy/atoum/tree/master/tests/units/classes) de *atoum*.  
+Vous trouverez également de l'assistance sur *atoum* en général et sur le bouchonnage en particulier sur le canal IRC *##atoum* sur le réseau *freenode*.
