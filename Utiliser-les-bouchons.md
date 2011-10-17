@@ -24,7 +24,7 @@ class bankAccount extends atoum\test
 ?>
 ```
 
-Par défaut, la méthode `mageekguy\atoum\test::mock()` crée une classe portant le même nom que la classe devant servir au bouchonnage, mais dans l'espace de nommage `\mock`, et le code précédent a donc provoquer la définition de la classe `\mock\vendor\project\database\client`.  
+Par défaut, la méthode `mageekguy\atoum\test::mock()` crée une classe portant le même nom que la classe ou l'interface devant servir au bouchonnage, mais dans l'espace de nommage `\mock`, et le code précédent a donc provoquer la définition de la classe `\mock\vendor\project\database\client`.  
 Il est possible de modifier ce comportement en indiquant l'espace de nommage désiré pour la classe de bouchonnage via le second argument de `mageekguy\atoum\test::mock()` :
 
 ```php
