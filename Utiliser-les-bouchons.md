@@ -165,7 +165,7 @@ class bankAccount extends atoum\test
       $databaseClient->getMockController()->query = function($query) use (& $record) {
          switch ($query)
          {
-            case 'SELECT * FROM foo WHERE bar = \'bar\'':
+            case 'SELECT * FROM foo WHERE bar = 1':
                return $records;
 
             default:
