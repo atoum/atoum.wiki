@@ -1,5 +1,5 @@
 *atoum* dispose d'un système de bouchonnage puissant et simple à mettre en œuvre.  
-Pour créer un bouchon, il faut commencer par créer sa classe à l'aide de la méthode `mageekguy\atoum\test::mock()`, de la manière suivante :
+Pour créer un bouchon, il faut commencer par créer la classe correspondante à l'aide de la méthode `mageekguy\atoum\test::mock()` :
 
 ```php
 <?php
