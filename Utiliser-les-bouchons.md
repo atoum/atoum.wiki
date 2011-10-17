@@ -77,6 +77,7 @@ class bankAccount extends atoum\test
 ?>
 ```
 
+Il est à noter qu'une ancienne syntaxe est utilisée dans la plupart des tests unitaires de *atoum*, de la forme `$this->mockGenerator->generate()`, mais il est recommandé d'utiliser `mageekguy\atoum\test::mock()` afin de faciliter à la fois la rédaction des tests et leur relecture.  
 Une fois la classe de bouchonnage définie via `mageekguy\atoum\test::mock()`, il n'y a plus qu'à en créer une instance très classiquement à l'aide de l'opérateur `new`.  
 Afin de faciliter la rédaction des tests, il peut être pertinent de créer un alias de l'espace de nommage `mock\vendor\project`à l'aide du mot-clef `use` :
 
