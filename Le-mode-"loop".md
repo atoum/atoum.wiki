@@ -77,7 +77,7 @@ Tout comme dans le cas ou tout s'est bien passé, si le développeur presse une 
 Cependant, s'il presse la touche `Enter`, au lieu de rejouer les mêmes tests comme dans le cas ou les tests ont été passés avec succès, *atoum* n'exécutera que les tests qui ne sont pas passés avec succès, au lieu de les rejouer dans leur intégralité.  
 Le développeur pourra alors dépiler les problèmes et rejouer les tests en erreur autant de fois que nécessaire simplement en appuyant sur `Enter`.  
 De plus, une fois que tous les tests en échec passeront à nouveau avec succès, *atoum* exécutera automatiquement la totalité de la suite de tests afin de détecter les éventuelles régressions introduite par la ou les corrections effectuées par le développeur.  
-Bien évidemment, le mode "loop" ne prend en compte que le fichier de test unitaire exécuté directement par PHP, comme dans l'exemple ci-dessous, ou bien ceux définis à l'aide de l'un des arguments suivants :
+Bien évidemment, le mode "loop" ne prend en compte que le fichier de test unitaire exécuté directement par PHP, comme dans l'exemple ci-dessous, ou bien ceux définis à l'aide de l'un des arguments suivants ou une combinaison de ces arguments :
 
 * `-f` qui permet de spécifier le fichier de test à exécuter ;
 * `-d` qui permet d'exécuter les fichiers de test contenus dans des répertoires ;
