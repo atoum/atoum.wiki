@@ -6,3 +6,4 @@
 * [indeed I know atoum, how could I not know it?](https://twitter.com/pierrejoye/status/116950623634722816)
 * [j'aime beaucoup la modernité du projet : PHAR, Namespace. L'intégrer fera avancer nos projets vers PHP 5.3](https://twitter.com/briceatwork/status/108180796543737858)
 * [Chers Dormeurs, arrêtez d'être Timide ou Grincheux, les Pro(f)s utilisent At(ch)oum le framework de TU PHP5.3 très Simple(t) qui rend Joyeux](https://twitter.com/#!/Guiled/status/129839017280798720)
+* [Je sais pas vous, mais #atoum donne plus envie d'écrire des #tests #unitaires que #PHPUnit : c'est clair, efficace #php](http://twitter.com/#!/Guiled/status/99951136131395584)
