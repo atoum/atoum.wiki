@@ -254,5 +254,83 @@ class bankAccount extends atoum\test
 ?>
 ```
 
+Il peut parfois être nécessaire de bouchonner un constructeur, et pour réaliser cela, *atoum* propose deux solutions.  
+La première solution consiste à :
+
+1. Créer une instance de la classe `\mageekguy\atoum\mock\controller` avant d'appeler le constructeur du bouchon ;
+2. Définir via ce contrôleur le comportement du constructeur du bouchon à l'aide d'une fonction anonyme ;
+3. Passer le contrôleur en dernier argument du constructeur du bouchon ;
+
+De cette façon, la fonction anonyme surchargeant le constructeur sera exécutée au lieu du constructeur de la classe bouchonnée.  
+
+```php
+<?php
+
+namespace vendor\project\tests\units;
+
+use
+   mageekguy\atoum,
+   vendor\project,
+   mock\vendor\project as mock
+;
+
+require __DIR__ . '/mageekguy.atoum.phar';
+
+class bankAccount extends atoum\test
+{
+   public function testGetOperations()
+   {
+      $this->mock('vendor\project\database\client');
+
+      $controller = new atoum\mock\controller();
+      $controller->__construct = function() {};
+
+      $databaseClient = new mock\database\client($controller);
+   }
+}
+
+?>
+```
+
+La seconde solution est en grande partie similaire à la première, la seule différence étant à la dernière étape :
+
+1. Créer une instance de la classe `\mageekguy\atoum\mock\controller` avant d'appeler le constructeur du bouchon ;
+2. Définir via ce contrôleur le comportement du constructeur du bouchon à l'aide d'une fonction anonyme ;
+3. Appeler sur le contrôleur la méthode `\mageekguy\atoum\mock\controller::injectInNextMockInstance()`.
+  
+Le contrôleur sera alors automatiquement injecté dans le prochain bouchon créé.  
+
+```php
+<?php
+
+namespace vendor\project\tests\units;
+
+use
+   mageekguy\atoum,
+   vendor\project,
+   mock\vendor\project as mock
+;
+
+require __DIR__ . '/mageekguy.atoum.phar';
+
+class bankAccount extends atoum\test
+{
+   public function testGetOperations()
+   {
+      $this->mock('vendor\project\database\client');
+
+      $controller = new atoum\mock\controller();
+      $controller->__construct = function() {};
+      $controller->injectInNextMockInstance();
+
+      $databaseClient = new mock\database\client();
+   }
+}
+
+?>
+```
+
+L'avantage de cette méthode est qu'une modification de la signature du constructeur d'un bouchon ne nécessitera pas une modification des tests, puisque le contrôleur n'est plus injecté dans l'instance du bouchon via un argument de son constructeur.
+
 Cette documentation est en cours de rédaction, si vous souhaitez en apprendre plus au sujet des bouchons de *atoum* en attendant sa finalisation, nous vous invitons à étudier les [tests unitaires](https://github.com/mageekguy/atoum/tree/master/tests/units/classes) de *atoum*.  
 Vous trouverez également de l'assistance sur *atoum* en général et sur le bouchonnage en particulier sur le canal IRC *##atoum* sur le réseau *freenode*.
