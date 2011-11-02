@@ -57,7 +57,7 @@ class bankAccount extends atoum\test
       ...
    }
 
-   public function beforeTestMethod($method)
+   public function afterTestMethod($method)
    {
       // Exécutée **après chaque** méthode de test.
 
