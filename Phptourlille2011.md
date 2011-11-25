@@ -1,9 +1,9 @@
-# Présentation
+# PHP Tour Lille 2011
+
+## Présentation
 
 Ce qui suit vient complèter le [diaporama](http://www.slideshare.net/slideshow/embed_code/10319120) qui a été utilisé lors de la conférence donnée par [Frédéric Hardy](http://blog.mageekbox.net) au [PHP Tour 2011](http://afup.org/pages/phptourlille2011) le 24 novembre 2011.
 L'objet de la conférence est de présenter le framework de tests unitaires [atoum](https://github.com/mageekguy/atoum) et plus particulièrement les valeurs qui régissent son développement et sa conception.  
-
-# Conférence
 
 ## Diapo 1 et 2
 
