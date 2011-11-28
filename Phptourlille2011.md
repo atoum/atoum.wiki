@@ -1,5 +1,7 @@
 # PHP Tour Lille 2011
 
+Le support de cette conférence est également disponible au format [pdf](http://medias.atoum.org/talks/phpTourLille2011/atoum.pdf).
+
 ![PHP Tour Lille 2011 diapo 1](http://medias.atoum.org/talks/phpTourLille2011/atoum.001.jpg)
 
 ## Introduction
