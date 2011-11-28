@@ -9,7 +9,7 @@ L'objet de la conférence est de présenter le framework de tests unitaires [ato
 
 [Vidéo](http://youtu.be/7X-p3TWalFY) de l'évolution du dépôt de code de [atoum](https://github.com/mageekguy/atoum) de sa création à aujourd'hui.
 
-[![Image](atoum.001.jpg)](http://medias.atoum.org/talks/phpTourLille2011/atoum.001.jpg "Diapo 1")
+![diapo 1](http://medias.atoum.org/phpTourLille2011/atoum.001.jpg)
 
 ## Diapo 1 et 2
 
