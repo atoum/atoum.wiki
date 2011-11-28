@@ -1,14 +1,9 @@
 # PHP Tour Lille 2011
 
-Le support de cette conférence est également disponible au format [pdf](http://medias.atoum.org/talks/phpTourLille2011/atoum.pdf).
-
 ![PHP Tour Lille 2011 diapo 1](http://medias.atoum.org/talks/phpTourLille2011/atoum.001.jpg)
 
-## Introduction
-
-[Vidéo](http://youtu.be/7X-p3TWalFY) de l'évolution du dépôt de code de [atoum](https://github.com/mageekguy/atoum) de sa création à aujourd'hui.
-
-## Conférence
+Le support de cette conférence est également disponible au format [pdf](http://medias.atoum.org/talks/phpTourLille2011/atoum.pdf).
+Une [vidéo](http://youtu.be/7X-p3TWalFY) de l'évolution du dépôt de code de [atoum](https://github.com/mageekguy/atoum) de sa création à aujourd'hui a servi d'introduction à la conférence.
 
 ![PHP Tour Lille 2011 diapo 2](http://medias.atoum.org/talks/phpTourLille2011/atoum.002.jpg)
 
