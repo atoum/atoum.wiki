@@ -1,1 +1,1 @@
-* [[PHP Tour Lille 2011|phpTourLille2011]]
+* [[PHP Tour Lille 2011|talks/phpTourLille2011]]
