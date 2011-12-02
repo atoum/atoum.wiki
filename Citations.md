@@ -8,3 +8,4 @@
 * [Chers Dormeurs, arrêtez d'être Timide ou Grincheux, les Pro(f)s utilisent At(ch)oum le framework de TU PHP5.3 très Simple(t) qui rend Joyeux](https://twitter.com/#!/Guiled/status/129839017280798720)
 * [Je sais pas vous, mais #atoum donne plus envie d'écrire des #tests #unitaires que #PHPUnit : c'est clair, efficace #php](http://twitter.com/#!/Guiled/status/99951136131395584)
 * [ Atoum est vraiment un plaisir à utiliser de par sa simplicité et sa légèreté donc n’hésitez pas à l’essayer car l’essayer, c’est l’adopter !](http://blog.eexit.net/2011/11/php-projet-silex-tdd-pour-le-code-metier.html)
+* [#atoum c'est genial  et trop simple :)](https://twitter.com/nfabre/status/142608190826221568)
