@@ -10,3 +10,4 @@
 * [ Atoum est vraiment un plaisir à utiliser de par sa simplicité et sa légèreté donc n’hésitez pas à l’essayer car l’essayer, c’est l’adopter !](http://blog.eexit.net/2011/11/php-projet-silex-tdd-pour-le-code-metier.html)
 * [#atoum c'est genial  et trop simple :)](https://twitter.com/nfabre/status/142608190826221568)
 * [@mageekguy merci pour #atoum tu m'a (enfin) fait apprécié les tests unitaires!](https://twitter.com/nlevee/status/142610864493694977)
+* [@dzuelke #atoum ftw /cc @mageekguy](https://twitter.com/pierrejoye/status/143388776603979777)
