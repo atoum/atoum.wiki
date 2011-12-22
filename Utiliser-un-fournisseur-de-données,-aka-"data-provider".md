@@ -46,7 +46,7 @@ class calculator extends atoum\test
 {
    ...
 
-   // Fournisseur de données qui sera utilisé par testSum().
+   // Fournisseur de données de testSum().
    public function sumDataProvider()
    {
       return array(
