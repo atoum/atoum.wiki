@@ -1,4 +1,4 @@
-Un fournisseur de données, aka "data provider", est une méthode d'une classe de test chargée de générer des arguments pour une méthode de test, arguments qui seront utilisées par ladite méthode pour valider des assertions.  
+Un fournisseur de données, aka "data provider", est une méthode d'une classe de test chargée de générer des arguments pour une méthode de test, arguments qui seront utilisés par ladite méthode pour valider des assertions.  
 La définition du fournisseur de données qui doit être utilisé par une méthode de test se fait grâce à l'annotation `@dataProvider` appliquée à la méthode de test concernée, de la manière suivante :
 
 ```
@@ -61,6 +61,6 @@ class calculator extends atoum\test
 ?>
 ```
 
-Lors de l'exécution des tests, *atoum* appelera la méthode de test `testSum()` successivement avec les arguments `(1, 1)`, `(1, 2)`, `(-1, 1)` et `(-1, 2)` renvoyés par la méthode `sumDataProvider()`.  
+Lors de l'exécution des tests, *atoum* appellera la méthode de test `testSum()` successivement avec les arguments `(1, 1)`, `(1, 2)`, `(-1, 1)` et `(-1, 2)` renvoyés par la méthode `sumDataProvider()`.  
 Attention, l'isolation des tests ne sera pas utilisée dans ce contexte, ce qui veut dire que chacun des appels successifs à la méthode `testSum()`sera réalisé dans le même processus PHP.  
 De plus, un fournisseur de données peut au choix retourner un tableau ou bien un itérateur.
