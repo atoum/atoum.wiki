@@ -70,7 +70,7 @@ use vendor\aBundle\Tests\Units;
 
 class ClearCacheCommand extends Units\Test
 {
-   protected function testBar()
+   public function testBar()
    {
    }
 }
