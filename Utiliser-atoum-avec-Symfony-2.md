@@ -42,7 +42,7 @@ abstract class Test extends atoum\test
 {
    public function __construct(score $score = null, locale $locale = null, adapter $adapter = null)
    {
-      $this->setTestsSubNamespace('Tests\Units');
+      $this->setTestNamespace('Tests\Units');
 
       parent::__construct($score, $locale, $adapter);
    }
