@@ -64,7 +64,7 @@ Ensuite, il ne reste plus qu'à créer dans ce répertoire le fichier `FooComman
 
 namespace vendor\aBundle\Tests\Units\Command;
 
-require_once '../Test.php';
+require_once __DIR__ . '/../Test.php';
 
 use vendor\aBundle\Tests\Units;
 
