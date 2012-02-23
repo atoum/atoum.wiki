@@ -23,25 +23,9 @@ Si vous n'utilisez pas l'archive PHAR de *atoum*, la commande à exécuter est d
 # php path/to/tests\units\test.php --bootstrap-file path/to/bootstrap/file ...
 ```
 
-Il est également possible de définir le fichier de "bootstrap" à utiliser via un fichier de configuration, à l'aide de la méthode `\mageekguy\atoum\runner::setBootstrapFile()`.  
-Dans un soucis de simplicité, il peut être pertnient de réaliser cette définition via le fichier de configuration par défaut de *atoum*, nommé `.atoum.php`.  
-S'il est situé dans le répertoire contenant les sources de *atoum* ou dans le même répertoire que son archive PHAR, ce fichier est en effet systèmatiquement utilisé en tant que fichier de configuration.  
-Il devient ainsi inutile d'utiliser systèmatiquement soit l'argument `-c`, soit l'argument `--configuration-files` pour définir le fichier de configuration à utiliser.  
-
-```
-<?php
-
-// Fichier .atoum.php
-
-// Definition du fichier de bootstrap
-$runner->setBootstrapFile(__DIR__ . '/bootstrap.php');
-
-?>
-```
-
-Attention, même si les deux fichiers contiennent du PHP, un fichier de bootstrap n'est pas un fichier de configuration et n'a donc pas les mêmes possibilités.  
+Attention, un fichier de bootstrap n'est pas un fichier de configuration et n'a donc pas les mêmes possibilités.  
 Dans un fichier de configuration, *atoum* est configurable via la variable `$runner`, qui n'est pas définie dans un fichier de "bootstrap".  
-De plus, ils ne sont pas inclus au même moment, puisque le fichier de configuration est utilisé par *atoum* avant même le début de l'exécution des tests, alors que le fichier de "bootstrap" est inclus juste avant l'exécution d'une méthode de test.
+De plus, ils ne sont pas inclus au même moment, puisque le fichier de configuration est inclus par *atoum* avant le début de l'exécution des tests mais après le lancement des tests, alors que le fichier de "bootstrap", s'il est défini, est le tout premier fichier inclus par *atoum* proprement dit.
 Enfin, le fichier de "bootstrap" peut permettre de ne pas avoir à inclure systématiquement le fichier `scripts/runner.php` ou l'archive PHAR de *atoum* dans les classes de test.  
 Cependant, dans ce cas, il ne sera plus possible d'exécuter directement un fichier de test directement via l'exécutable PHP en ligne de commande.  
 Pour cela, il suffit d'inclure dans le fichier de "bootstrap" le fichier `scripts/runner.php` ou l'archive PHAR de *atoum* et d'exécuter systématiquement les tests en ligne de commande via `scripts/runner.php` ou l'archive PHAR.  
