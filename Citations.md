@@ -11,3 +11,6 @@
 * [#atoum c'est genial  et trop simple :)](https://twitter.com/nfabre/status/142608190826221568)
 * [@mageekguy merci pour #atoum tu m'a (enfin) fait apprécié les tests unitaires!](https://twitter.com/nlevee/status/142610864493694977)
 * [@dzuelke #atoum ftw /cc @mageekguy](https://twitter.com/pierrejoye/status/143388776603979777)
+* [Atoum = GIT / PHPUnit = SVN. Atoum est aux Tests ce que GIT est au Versioning.](https://twitter.com/julien_breux/status/177008279883489280)
+* [Atoum, un test unitaire #PHP très puissant](https://twitter.com/florentdenis/status/177418328413966337)
+* [La douleur de repasser à #PHPUnit après avoir touché à #atoum](https://twitter.com/davidguyon/status/177794017025728512)
