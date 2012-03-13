@@ -69,7 +69,7 @@ Et pour ne pas avoir à répéter l'appel à cette méthode dans chaque classe d
 ``` php
 <?php
 
-namespace vendor\project\Tests\Units;
+namespace vendor\project\my\tests;
 
 require_once __DIR__ . '/mageekguy.atoum.phar';
 
@@ -79,7 +79,7 @@ abstract class Test extends atoum\test
 {
    public function __construct(score $score = null, locale $locale = null, adapter $adapter = null)
    {
-      $this->setTestNamespace('Tests\Units');
+       $this->setTestNamespace('#\\\my\\\tests\\\#');
 
       parent::__construct($score, $locale, $adapter);
    }
@@ -93,14 +93,14 @@ Ainsi, vous n'aurez plus qu'à faire dériver vos classes de tests unitaires de 
 ``` php
 <?php
 
-namespace vendor\project\Tests\Units\modules;
+namespace vendor\project\my\tests\modules;
 
 require_once __DIR__ . '/mageekguy.atoum.phar';
 
 use mageekguy\atoum;
-use vendor\project\Tests\Units;
+use vendor\project\my\tests;
 
-class aModule extends Units\Test
+class aModule extends tests\Test
 {
    public function testDoSomething()
    {
