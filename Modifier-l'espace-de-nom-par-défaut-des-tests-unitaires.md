@@ -34,7 +34,7 @@ abstract class aClass extends atoum\test
 ```
 
 Cette méthode est simple et rapide à mettre en œuvre, mais elle présente l'inconvénient de devoir être répétée dans chaque classe de test, ce qui peut compliquer leur maintenance en cas de modification de leur espace de nom.  
-L'alternative consiste à faire appel à la méthode \mageekguy\atoum\test::setTestNamespace() dans le constructeur de la classe de test, de la manière suivante :
+L'alternative consiste à faire appel à la méthode `\mageekguy\atoum\test::setTestNamespace()` dans le constructeur de la classe de test, de la manière suivante :
 
 ``` php
 <?php
