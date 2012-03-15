@@ -14,3 +14,4 @@
 * [Atoum = GIT / PHPUnit = SVN. Atoum est aux Tests ce que GIT est au Versioning.](https://twitter.com/julien_breux/status/177008279883489280)
 * [Atoum, un test unitaire #PHP très puissant](https://twitter.com/florentdenis/status/177418328413966337)
 * [La douleur de repasser à #PHPUnit après avoir touché à #atoum](https://twitter.com/davidguyon/status/177794017025728512)
+* [atoum est plus agréable, plus rapide, plus lisible. Ça donne envie d'écrire des tests et c'est bien l'argument fort](https://twitter.com/ludofleury/status/180100038217838593)
