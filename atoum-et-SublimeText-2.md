@@ -1,2 +1,2 @@
-Un [plug-in pour SublimeText 2](https://github.com/toin0u/Sublime-atoum) est disponible et permet l'exécution des tests unitaires par **atoum** sans quitter l'éditeur, de la même façon que le [plug-in disponible pour VIM](https://github.com/mageekguy/atoum/wiki/atoum-et-VIM).  
+Un [plug-in pour SublimeText 2](https://github.com/toin0u/Sublime-atoum) permet l'exécution des tests unitaires par **atoum** et la visualisation du résultat sans quitter l'éditeur, de la même façon que le [plug-in disponible pour VIM](https://github.com/mageekguy/atoum/wiki/atoum-et-VIM).  
 Les informations nécessaires à son installation et à sa configuration sont disponibles [via le blog de son auteur](http://sbin.dk/2012/05/19/atoum-sublime-text-2-plugin/).
