@@ -16,3 +16,4 @@
 * [La douleur de repasser à #PHPUnit après avoir touché à #atoum](https://twitter.com/davidguyon/status/177794017025728512)
 * [atoum est plus agréable, plus rapide, plus lisible. Ça donne envie d'écrire des tests et c'est bien l'argument fort](https://twitter.com/ludofleury/status/180100038217838593)
 * [The learning curve [of atoum] is unbeatable [...] and finally writing unit tests with atoum is fun.](http://testonsteroid.tumblr.com/post/20176732842/php-unit-testing-with-atoum)
+* [#Atoum me simplifie tellement les tests qu'il est utilisé sur ma prochaine solution ;)](https://twitter.com/julien_breux/status/206796254515167232)
