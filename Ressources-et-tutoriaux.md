@@ -1,3 +1,4 @@
-* Un excellent [tutorial](http://www.croes.org/gerald/blog/testez-votre-code-avec-atoum/558/) par [Gérald Croës](http://www.croes.org/gerald/blog) pour débuter avec atoum.
+* Un excellent [tutorial](http://www.croes.org/gerald/blog/testez-votre-code-avec-atoum/558/) par [Gérald Croës](http://www.croes.org/gerald/blog) pour débuter avec *atoum*.
 * Un [plug-in](https://github.com/agallou/sfAtoumPlugin) pour Symfony 1.x.
-* Un [billet](http://blog.eexit.net/2011/11/php-projet-silex-tdd-pour-le-code-metier.html) de Joris Berthelot qui explique comment utiliser atoum avec [Silex](http://silex.sensiolabs.org/) en développement piloté par les tests.
+* Un [billet](http://blog.eexit.net/2011/11/php-projet-silex-tdd-pour-le-code-metier.html) de Joris Berthelot qui explique comment utiliser *atoum* avec [Silex](http://silex.sensiolabs.org/) en développement piloté par les tests.
+* Un [billet](http://testonsteroid.tumblr.com/post/20815956422/jenkins-php-template-on-the-edge) de Ludovic Fleury qui explique comment utiliser *atoum* avec composer, Symfony 2, et phpDocumentor.
