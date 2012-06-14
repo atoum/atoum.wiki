@@ -17,3 +17,4 @@
 * [atoum est plus agréable, plus rapide, plus lisible. Ça donne envie d'écrire des tests et c'est bien l'argument fort](https://twitter.com/ludofleury/status/180100038217838593)
 * [The learning curve [of atoum] is unbeatable [...] and finally writing unit tests with atoum is fun.](http://testonsteroid.tumblr.com/post/20176732842/php-unit-testing-with-atoum)
 * [#Atoum me simplifie tellement les tests qu'il est utilisé sur ma prochaine solution ;)](https://twitter.com/julien_breux/status/206796254515167232)
+* [#Atoum n'est pas un clone de ce qui existe. Ça a été pensé pour le dev et le test devient simple et fun](https://twitter.com/marmotz/status/213234440179154945)
