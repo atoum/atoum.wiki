@@ -19,3 +19,4 @@
 * [#Atoum me simplifie tellement les tests qu'il est utilisé sur ma prochaine solution ;)](https://twitter.com/julien_breux/status/206796254515167232)
 * [#Atoum n'est pas un clone de ce qui existe. Ça a été pensé pour le dev et le test devient simple et fun](https://twitter.com/marmotz/status/213234440179154945)
 * [ha mais c'est trop bien :) #atoum (surtout pour tester du code un peu bancal). nice !](https://twitter.com/omansour/status/212925469845241861)
+* [#atoum: je n'en fais que depuis hier soir, mais je le trouve déjà beaucoup plus intuitif que #phpunit ! \o/](https://twitter.com/odolbeau/status/220118850442764289)
