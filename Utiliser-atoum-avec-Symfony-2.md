@@ -40,11 +40,13 @@ require_once __DIR__ . '/../../../../../vendor/mageekguy.atoum.phar';
 
 abstract class Test extends atoum\test
 {
-   public function __construct(score $score = null, locale $locale = null, adapter $adapter = null)
+   abstract class Test extends atoum\test
    {
-      $this->setTestNamespace('Tests\Units');
-
-      parent::__construct($score, $locale, $adapter);
+      public function __construct(atoum\factory $factory = null)
+      {
+         $this->setTestNamespace('Tests\Units');
+         parent::__construct($factory);
+      }
    }
 }
 
