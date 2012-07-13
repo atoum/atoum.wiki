@@ -1,9 +1,8 @@
-
 # Rendez-vous [AFUP](http://www.afup.org) à Lyon le 11 juillet 2012
 
 ![RDV AFUP du 11 juillet 2012 diapo 1](http://medias.atoum.org/talks/rdvAfupLyon11072012/TDDAvecAtoum.001.jpg)
 
-Nous sommes réunis aujourd’hui grâce à l’antenne lyonnaise de l’AFUP et à la société Elao pour parler de « TDD » et de *atoum*.  
+Nous sommes réunis aujourd’hui grâce à l’antenne lyonnaise de l’[AFUP](http://www.afup.org) et à la société [Elao](http://www.elao.com) pour parler de « TDD » et de *atoum*.  
 Je vais donc commencer par vous expliquer pendant environs une dizaine de minutes ce qu’est le « TDD ».  
 Ensuite, dans un second temps, je vous présenterai pendant une dizaine de minutes *atoum* et plus particulièrement les principes fondamentaux qui régissent à la fois son développement et son utilisation.  
 Enfin, je poursuivrai par une démonstration de *atoum* qui durera approximativement une trentaine de minutes, avant de conclure par la traditionnelle session de questions/réponses.  
