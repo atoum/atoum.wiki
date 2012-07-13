@@ -105,7 +105,7 @@ Et pour cela, il existe plusieurs méthodes, à savoir Github, composer et l’a
 
 L’installation de *atoum* via Github est tout ce qu’il y a de plus triviale puisqu’il suffit de cloner son dépôt pour pouvoir commencer immédiatement à l’utiliser.  
 
-![RDV AFUP du 11 juillet 2012 diapo 18](http://medias.atoum.org/talks/rdvAfupLyon11072012/TDDAvecAtoum.18.jpg)
+![RDV AFUP du 11 juillet 2012 diapo 18](http://medias.atoum.org/talks/rdvAfupLyon11072012/TDDAvecAtoum.018.jpg)
 
 L’installation de *atoum* via composer est également très simple puisqu’il suffit d’ajouter la dépendance correspondante au fichier « composer.json » pour pouvoir en bénéficier.  
 
