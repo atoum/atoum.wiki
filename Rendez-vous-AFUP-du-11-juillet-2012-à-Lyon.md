@@ -1,5 +1,8 @@
 # Rendez-vous [AFUP](http://www.afup.org) à Lyon le 11 juillet 2012
 
+Le support de cette conférence est également disponible au format [pdf](http://medias.atoum.org/talks/rdvAfupLyon11072012/TDDAvecAtoum.pdf).  
+Une [vidéo](http://www.youtube.com/watch?v=lzdszI2c5HY&feature=youtu.be) de l'évolution du dépôt de code de [atoum](http://www.atoum.org) de sa création à aujourd'hui a servi d'introduction à la conférence.
+
 ![RDV AFUP du 11 juillet 2012 diapo 1](http://medias.atoum.org/talks/rdvAfupLyon11072012/TDDAvecAtoum.001.jpg)
 
 Nous sommes réunis aujourd’hui grâce à l’antenne lyonnaise de l’[AFUP](http://www.afup.org) et à la société [Elao](http://www.elao.com) pour parler de « TDD » et de *atoum*.  
