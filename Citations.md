@@ -20,3 +20,4 @@
 * [#Atoum n'est pas un clone de ce qui existe. Ça a été pensé pour le dev et le test devient simple et fun](https://twitter.com/marmotz/status/213234440179154945)
 * [ha mais c'est trop bien :) #atoum (surtout pour tester du code un peu bancal). nice !](https://twitter.com/omansour/status/212925469845241861)
 * [#atoum: je n'en fais que depuis hier soir, mais je le trouve déjà beaucoup plus intuitif que #phpunit ! \o/](https://twitter.com/odolbeau/status/220118850442764289)
+* [Mock system on #atoum is just awesome … Methods keeps the behavior of mocked class by default, so easy to test an object with internal calls](https://twitter.com/steph_py/status/225527973565046784)
