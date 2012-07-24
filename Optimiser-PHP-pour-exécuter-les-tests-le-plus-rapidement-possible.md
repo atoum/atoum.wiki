@@ -21,7 +21,7 @@ Traditionnellement, une fois les sources du langage récupéré via [php.net](ht
 
 Il est à noter que la commande `make install` doit être exécutée en tant que super-administrateur pour fonctionner correctement.  
 Vu que nous voulons une version sur mesure de PHP, il est nécessaire de modifier cette procédure au niveau de la commande `./configure`.  
-C'est en effet cette commande qui permet de définir, entre autre chose, les modules qui seront intégré à PHP lors de sa compilation, comme le prouve le résultat de la commande `./configure --help`.  
+C'est en effet cette commande qui permet de définir, entre autre chose, les modules qui seront intégrés à PHP lors de sa compilation, comme le prouve le résultat de la commande `./configure --help`.  
 Pour obtenir une version de PHP correspondant précisément à vos besoins, il faut donc commencer par demander la désactivation de l'ensemble des modules par défaut, via l'option `--disable-all`.  
 Une fois cela effectué, il faut ajouter l'option `--enable-cli` pour obtenir uniquement à l'issue de la compilation uniquement le binaire PHP utilisable en ligne de commande.  
 Il n'y a plus ensuite qu'à ajouter via les options `--enable-*` adéquate les modules nécessaires à l'exécution de vos tests, ainsi que les éventuelles options `--with-*` nécessaires à la compilation de ces modules.  
