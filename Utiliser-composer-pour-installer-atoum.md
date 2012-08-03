@@ -3,7 +3,7 @@ Pour installer *atoum* avec [composer](https://github.com/composer/composer), il
 ```
 {
     "require": {
-        "mageekguy/atoum": "master-dev"
+        "mageekguy/atoum": "dev-master"
     }
 }
 ```
