@@ -23,3 +23,4 @@
 * [Mock system on #atoum is just awesome … Methods keeps the behavior of mocked class by default, so easy to test an object with internal calls](https://twitter.com/steph_py/status/225527973565046784)
 * [Aujourd'hui premier test avec atoum :)  ça rox ! Avec clover xml](https://twitter.com/the_shinji62/status/227877265072062464)
 * [Je maudis @mageekguy d'avoir écrit #atoum. À cause de lui, l'utilisation de tout autre #framework de #TestUnitaire est un véritable supplice](https://twitter.com/marmotz/status/235389600439357440)
+* [C'est "blazing fast". SERIOUSLY](https://gist.github.com/2002661)
