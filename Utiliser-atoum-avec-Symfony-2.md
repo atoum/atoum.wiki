@@ -58,7 +58,7 @@ abstract class Test extends atoum\test
 ## Étape 4 : Créez votre classe de tests unitaires
 
 Vous disposez maintenant de tout ce qu'il faut pour créer votre première classe de tests unitaires au sein d'un projet utilisant *Symfony 2*.  
-Il vous suffit maintenant de vous rendre dans le répertoire `src\vendor\aBundle\Tests\Units` et de créer le répertoire correspondant à la nature ce ce que vous voulez tester, par exemple `Command` si vous souhaiter tester la classe `vendor\aBundle\Command\FooCommand`.  
+Il vous suffit maintenant de vous rendre dans le répertoire `src\vendor\aBundle\Tests\Units` et de créer le répertoire correspondant à la nature de ce que vous voulez tester, par exemple `Command` si vous souhaiter tester la classe `vendor\aBundle\Command\FooCommand`.  
 Ensuite, il ne reste plus qu'à créer dans ce répertoire le fichier `FooCommand.php` et d'y mettre le code suivante :
 
 ``` php
