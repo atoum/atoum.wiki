@@ -1,4 +1,4 @@
-Dans certain cas, il est intéressant de lancer tous les tests de un ou plusieurs répertoires en une seule commande, de la manière suivante :
+Dans certains cas, il est intéressant de lancer tous les tests de un ou plusieurs répertoires en une seule commande, de la manière suivante :
 ```
 # ./bin/atoum
 ```
