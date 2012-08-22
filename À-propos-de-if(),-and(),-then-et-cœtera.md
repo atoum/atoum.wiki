@@ -73,6 +73,7 @@ $this
 ```
 Le test précédent présente un inconvénient en terme de maintenance, car si le développeur a besoin d'intercaler un ou plusieurs nouveaux appels à `bar::doSomething()` entre les deux appels déjà effectués, il sera obligé de mettre à jour en conséquence la valeur de l'argument passé à `exactly()`.  
 Pour remédier à ce problème, il est possible de recourir à la méthode `resetCalls()` du contrôleur du bouchon de la manière suivante :
+```php
 $this
    ->if($foo = new \mock\foo())
    ->and($bar = new bar($foo))
@@ -88,7 +89,7 @@ $this
 En effet, la méthode `resetCalls()` efface la mémoire du contrôleur et il est donc possible d'écrire l'assertion suivante comme si le bouchon n'avait jamais été utilisé.  
 Le mot-clef `assert` permet de se passer de l'appel explicite à `resetCalls()` et de plus il provoque l'effacement de la mémoire de l'ensemble des adaptateurs et des contrôleurs de bouchon définis au moment de son utilisation.  
 Grâce à lui, il est donc possible d'écrire le test précédent d'une façon plus simple et plus lisible, d'autant qu'il est possible de passer une chaîne de caractère à `assert` afin d'expliquer le rôle des assertions suivantes :
-```
+``` php
 $this
    ->assert('Foo is empty')
       ->if($foo = new \mock\foo())
