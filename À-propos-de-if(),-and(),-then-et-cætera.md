@@ -1,4 +1,4 @@
-Il est possible d'écrire des tests unitaires avec *atoum* de plusieurs manières, et l'une d'elle est d'utiliser des mots-clefs tels que `if`, `and` ou bien encore `then` ou `when`, de la manière suivante :
+Il est possible d'écrire des tests unitaires avec *atoum* de plusieurs manières, et l'une d'elle est d'utiliser des mots-clefs tels que `if`, `and` ou bien encore `then`, `when` ou `assert`, de la manière suivante :
 ```php
 $this
    ->if($computer = new computer()))
