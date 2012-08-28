@@ -5,3 +5,4 @@
 * Un autre [billet](http://blog.eexit.net/2012/06/php-utiliser-lautoloader-de-composer-avec-atoum.html) de Joris Berthelot pour qui explique comment utiliser *atoum* avec le [Zend Framework](http://framework.zend.com/).
 * Un [billet](http://testonsteroid.tumblr.com/post/20815956422/jenkins-php-template-on-the-edge) de Ludovic Fleury qui explique comment utiliser *atoum* avec composer, Symfony 2, et phpDocumentor.
 * Un [billet](http://tech.m6web.fr/integration-continue-avec-jenkins-et-atoum) sur le [blog technique de M6 Web](http://tech.m6web.fr) expliquant comment utiliser *atoum* avec [Jenkins](http://jenkins-ci.org/).
+* Une [conférence](https://speakerdeck.com/u/jubianchi/p/inspection-continue-avec-atoum-sonar) de [Julien Bianchi](http://twitter.com/jubianchi) expliquant comment utiliser *atoum* avec [Sonar](http://www.sonarsource.org).
