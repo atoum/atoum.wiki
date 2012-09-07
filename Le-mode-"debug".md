@@ -1,7 +1,7 @@
 Parfois, un test ne passe pas et il est difficile d'en découvrir la raison.  
 Dans ce cas, l'une des techniques possibles pour remédier au problème est de tracer le comportement du code concerné, soit directement au cœur de la classe testée à l'aide de fonctions du type de `var_dump()` ou `printr()`, soit au niveau du test unitaire.  
 Et il se trouve que *atoum* dispose d'un certain nombre d'outils pour faciliter la tâche du développeur dans ce dernier contexte.  
-Ces outils ne sont cependant actif que lorsque *atoum* est exécuté à l'aide de l'argument `--debug`, afin que l'exécution des tests unitaires ne soit pas perturbée par les éventuelles instructions relatives au déboggage hors de ce contexte.
+Ces outils ne sont cependant actif que lorsque *atoum* est exécuté à l'aide de l'argument `--debug`, afin que l'exécution des tests unitaires ne soit pas perturbée par les instructions relatives au déboggage hors de ce contexte.
 Lorsque l'argument `--debug` est utilisé, trois méthodes peuvent être activée :
 
 * `dump()` qui permet de connaître le contenu d'une variable ;  
