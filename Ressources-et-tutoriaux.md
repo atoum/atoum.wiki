@@ -6,3 +6,4 @@
 * Un [billet](http://testonsteroid.tumblr.com/post/20815956422/jenkins-php-template-on-the-edge) de Ludovic Fleury qui explique comment utiliser *atoum* avec composer, Symfony 2, et phpDocumentor.
 * Un [billet](http://tech.m6web.fr/integration-continue-avec-jenkins-et-atoum) sur le [blog technique de M6 Web](http://tech.m6web.fr) expliquant comment utiliser *atoum* avec [Jenkins](http://jenkins-ci.org/).
 * Une [conférence](https://speakerdeck.com/u/jubianchi/p/inspection-continue-avec-atoum-sonar) de [Julien Bianchi](http://twitter.com/jubianchi) expliquant comment utiliser *atoum* avec [Sonar](http://www.sonarsource.org).
+* Un [billet](http://sbin.dk/2012/09/17/simple-tdd-with-atoum/) de [@toinOu](http://twitter.com/toin0u) en anglais pour utiliser *atoum* avec [watchr](https://github.com/mynyml/watchr). 
