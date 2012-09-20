@@ -27,3 +27,4 @@
 * [j'ai passé ma journée à faire du TDD avec #atoum et je peut dire que l'essayer c'est l'adopter](https://twitter.com/b_thuillier/status/239034578403221504)
 * [les #mock avec #atoum c'est vraiment un plaisir](https://twitter.com/b_thuillier/status/240411313925398528)
 * [#Atoum asserts are so clear! Mocks are so amazing! Great new #UnitTesting experience! :)](https://twitter.com/ph3nol/status/244435219598430210)
+* [Trop de la bombe atoum](https://twitter.com/oziks/status/248720413444685824)
