@@ -28,3 +28,4 @@
 * [les #mock avec #atoum c'est vraiment un plaisir](https://twitter.com/b_thuillier/status/240411313925398528)
 * [#Atoum asserts are so clear! Mocks are so amazing! Great new #UnitTesting experience! :)](https://twitter.com/ph3nol/status/244435219598430210)
 * [Trop de la bombe atoum](https://twitter.com/oziks/status/248720413444685824)
+* [After “ack better than grep”, Atoum better than PHPUnit !](https://twitter.com/jeremyfreeagent/status/251266310003105792)
