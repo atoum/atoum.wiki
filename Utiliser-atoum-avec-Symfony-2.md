@@ -70,7 +70,7 @@ require_once __DIR__ . '/../Test.php';
 
 use vendor\aBundle\Tests\Units;
 
-class ClearCacheCommand extends Units\Test
+class FooCommand extends Units\Test
 {
    public function testBar()
    {
