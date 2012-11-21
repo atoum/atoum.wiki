@@ -10,7 +10,7 @@ Exemple avec le gestionnaire de dépendances Composer:
 ```
 "require-dev": {
         "behat/behat": "2.4@stable",
-        "mageekguy/atoum": "dev-master",
+        "atoum/atoum": "dev-master",
 }
 ```
 
