@@ -4,6 +4,7 @@
 * Un [billet](http://blog.eexit.net/2011/11/php-projet-silex-tdd-pour-le-code-metier.html) de Joris Berthelot qui explique comment utiliser *atoum* avec [Silex](http://silex.sensiolabs.org/) en développement piloté par les tests.
 * Un autre [billet](http://blog.eexit.net/2012/06/php-utiliser-lautoloader-de-composer-avec-atoum.html) de Joris Berthelot pour qui explique comment utiliser *atoum* avec le [Zend Framework](http://framework.zend.com/).
 * Un [billet](http://testonsteroid.tumblr.com/post/20815956422/jenkins-php-template-on-the-edge) de Ludovic Fleury qui explique comment utiliser *atoum* avec composer, Symfony 2, et phpDocumentor.
+* Un [autre billet](http://testonsteroid.tumblr.com/post/27492810842/atoum-inside-behat-php-test-combo) de Ludovic Fleury qui explique comment utiliser les assertions de *atoum* dans [Behat](http://behat.org).
 * Un [billet](http://tech.m6web.fr/integration-continue-avec-jenkins-et-atoum) sur le [blog technique de M6 Web](http://tech.m6web.fr) expliquant comment utiliser *atoum* avec [Jenkins](http://jenkins-ci.org/).
 * Une [conférence](https://speakerdeck.com/u/jubianchi/p/inspection-continue-avec-atoum-sonar) de [Julien Bianchi](http://twitter.com/jubianchi) expliquant comment utiliser *atoum* avec [Sonar](http://www.sonarsource.org).
 * Un [billet](http://sbin.dk/2012/09/17/simple-tdd-with-atoum/) de [@toinOu](http://twitter.com/toin0u) en anglais pour utiliser *atoum* avec [watchr](https://github.com/mynyml/watchr). 
