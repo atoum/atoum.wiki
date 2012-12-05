@@ -3,7 +3,7 @@
 ![PHP Tour Nantes 2012 diapo 1](http://medias.atoum.org/talks/phpTourNantes2012/001.jpg)
 
 Le support de cette conférence est également disponible au format [pdf](http://medias.atoum.org/talks/phpTourNantes2012/commentTesterDuCodeContentantDesServicesWeb.pdf).
-Une [vidéo](http://youtu.be/oAekJT2IBWE) de l'évolution du dépôt de code de [atoum](https://github.com/mageekguy/atoum) de sa création au jour de la conférence a servi d'introduction.
+Une [vidéo](http://youtu.be/oAekJT2IBWE) de l'évolution du dépôt de code de [atoum](https://github.com/atoum/atoum) de sa création au jour de la conférence a servi d'introduction.
 Les scripts utilisés pour illustrer le propos sont également [disponibles](http://medias.atoum.org/talks/phpTourNantes2012/scripts.tgz).
 
 ![PHP Tour Nantes 2012 diapo 2](http://medias.atoum.org/talks/phpTourNantes2012/002.jpg)
