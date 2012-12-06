@@ -31,7 +31,6 @@
 * [After “ack better than grep”, Atoum better than PHPUnit !](https://twitter.com/jeremyfreeagent/status/251266310003105792)
 * [#atoum Mocker une factory depuis son interface, modifier son comportement pour qu'elle retourne elle même un mock ? 3 lignes. #facile #top](https://twitter.com/geraldcroes/status/276645704846426112)
 * [C'est pas compliqué : #PHPUnit c'est bien, #atoum c'est mieux !](https://twitter.com/gdelamarre/status/275956999500484609)
-(https://twitter.com/clemkeirua/status/275933396306370561)
 * [#atoum est facile à prendre en main, l'architecture est intuitive et le chainage des assertions rend les tests agréables à lire](https://twitter.com/clemkeirua/status/275933396306370561)
 * [pour des projets en php5.3+ atoum est super, de + @mageekguy et les autres contributeurs son super reactif ;) et puis c'est rapide](https://twitter.com/euskadi31/status/275933001932754945)
 * [Yes ! enfin du php ≥ 5.3 pour nos piles techniques, on va pouvoir enfin tout #atoum iser !](https://twitter.com/gorghoa/status/274173974508863488)
