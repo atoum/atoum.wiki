@@ -29,7 +29,7 @@ Ainsi, vous pouvez détecter et corriger au plus tôt la plupart sinon la totali
 
 ![PHP Tour Nantes 2012 diapo 6](http://medias.atoum.org/talks/phpTourNantes2012/006.jpg)
 
-Or, l'utilisation de services web dans vos tests peut vous poser un certain nombre de problèmes susceptibles de vous donner extrêmement mal au crâne, voir même vous donner l'envie d'abandonner d'abandonner toute politique relative à la qualité logicielle.
+Or, l'utilisation de services web dans vos tests peut vous poser un certain nombre de problèmes susceptibles de vous donner extrêmement mal au crâne, voir même vous donner l'envie d'abandonner toute politique relative à la qualité logicielle.
 
 ![PHP Tour Nantes 2012 diapo 7](http://medias.atoum.org/talks/phpTourNantes2012/007.jpg)
 
