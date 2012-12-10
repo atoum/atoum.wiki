@@ -9,3 +9,4 @@
 * Une [conférence](https://speakerdeck.com/u/jubianchi/p/inspection-continue-avec-atoum-sonar) de [Julien Bianchi](http://twitter.com/jubianchi) expliquant comment utiliser *atoum* avec [Sonar](http://www.sonarsource.org).
 * Un [billet](http://sbin.dk/2012/09/17/simple-tdd-with-atoum/) de [@toinOu](http://twitter.com/toin0u) en anglais pour utiliser *atoum* avec [watchr](https://github.com/mynyml/watchr). 
 * Une [conférence](http://prezi.com/pr_8ylm4dxxt/atoum/) de Stéphane Py présentant *atoum*.
+* Un [billet](http://sbin.dk/2012/09/18/how-to-use-atoum-with-sismo/) d'[Antoine Corcy](http://sbin.dk/about/) pour utiliser *atoum* avec [sismo](http://sismo.sensiolabs.org).
