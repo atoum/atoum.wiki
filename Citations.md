@@ -34,3 +34,4 @@
 * [#atoum est facile à prendre en main, l'architecture est intuitive et le chainage des assertions rend les tests agréables à lire](https://twitter.com/clemkeirua/status/275933396306370561)
 * [pour des projets en php5.3+ atoum est super, de + @mageekguy et les autres contributeurs son super reactif ;) et puis c'est rapide](https://twitter.com/euskadi31/status/275933001932754945)
 * [Yes ! enfin du php ≥ 5.3 pour nos piles techniques, on va pouvoir enfin tout #atoum iser !](https://twitter.com/gorghoa/status/274173974508863488)
+* [Le framework open-source Atoum apporte un vent de fraicheur et de modernité dans le milieu des tests unitaires en PHP](http://www.clever-age.com/veille/publications/fiches-produits/atoum.html)
