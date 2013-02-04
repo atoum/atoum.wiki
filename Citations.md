@@ -36,3 +36,4 @@
 * [Yes ! enfin du php ≥ 5.3 pour nos piles techniques, on va pouvoir enfin tout #atoum iser !](https://twitter.com/gorghoa/status/274173974508863488)
 * [Le framework open-source Atoum apporte un vent de fraicheur et de modernité dans le milieu des tests unitaires en PHP](http://www.clever-age.com/veille/publications/fiches-produits/atoum.html)
 * [L'interface fluid d'#atoum est un vrai bonheur, écrire des tests et être super lisible … c'est beau !](https://twitter.com/steph_py/status/296290400283549696)
+*[Le testing fourmille d'excellents outils comme atoum, framework ayant pour but de rendre les tests unitaires simples et rapides](http://www.24joursdeweb.fr/2012/le-renouveau-de-php/)
