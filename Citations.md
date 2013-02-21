@@ -37,3 +37,4 @@
 * [Le framework open-source Atoum apporte un vent de fraicheur et de modernité dans le milieu des tests unitaires en PHP](http://www.clever-age.com/veille/publications/fiches-produits/atoum.html)
 * [L'interface fluid d'#atoum est un vrai bonheur, écrire des tests et être super lisible … c'est beau !](https://twitter.com/steph_py/status/296290400283549696)
 * [Le testing fourmille d'excellents outils comme atoum, framework ayant pour but de rendre les tests unitaires simples et rapides](http://www.24joursdeweb.fr/2012/le-renouveau-de-php/)
+* [à la place de #PHPUnit je ne peux que conseiller l’excellent #atoum](https://twitter.com/b_thuillier/status/304336496188604416)
