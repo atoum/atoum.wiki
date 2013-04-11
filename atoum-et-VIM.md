@@ -1,1 +1,1 @@
-http://docs.atoum.org/fr/chapter1.html#VIM
+http://docs.atoum.org/fr/chapitre1.html#VIM
