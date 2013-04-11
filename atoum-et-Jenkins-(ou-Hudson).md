@@ -1,1 +1,1 @@
-http://docs.atoum.org/fr/chapter4.html#Utilisation-dans-Jenkins-ou-Hudson
+http://docs.atoum.org/fr/chapitre4.html#Utilisation-dans-Jenkins-ou-Hudson
