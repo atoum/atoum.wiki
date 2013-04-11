@@ -1,1 +1,1 @@
-http://docs.atoum.org/fr/chapter4.html#toc
+http://docs.atoum.org/fr/chapitre4.html#Hook-git
