@@ -10,4 +10,3 @@
 * Un [billet](http://sbin.dk/2012/09/17/simple-tdd-with-atoum/) de [@toinOu](http://twitter.com/toin0u) en anglais pour utiliser *atoum* avec [watchr](https://github.com/mynyml/watchr). 
 * Une [conférence](http://prezi.com/pr_8ylm4dxxt/atoum/) de Stéphane Py présentant *atoum*.
 * Un [billet](http://sbin.dk/2012/09/18/how-to-use-atoum-with-sismo/) d'[Antoine Corcy](http://sbin.dk/about/) pour utiliser *atoum* avec [sismo](http://sismo.sensiolabs.org).
-* Un [billet](http://www.amicalement-web.net/atoum-tire-la-couverture/2013/04/24/) de [Timothé Barray](https://twitter.com/timbarray) à propos de atoum en général et de la couverture de code en particulier.
