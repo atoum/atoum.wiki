@@ -40,3 +40,4 @@
 * [à la place de #PHPUnit je ne peux que conseiller l’excellent #atoum](https://twitter.com/b_thuillier/status/304336496188604416)
 * [#atoum FTW. Much easier, modern and clean :-)](https://twitter.com/PierreJoye/status/309522476013076481)
 * [The purposing of the \mock namespace is GENIUS](https://twitter.com/quadhome/status/324070821830205440)
+* [Honnêtement atoum ca envoie.](https://twitter.com/timbarray/status/327046144649744384)
