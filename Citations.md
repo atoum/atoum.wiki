@@ -41,3 +41,4 @@
 * [#atoum FTW. Much easier, modern and clean :-)](https://twitter.com/PierreJoye/status/309522476013076481)
 * [The purposing of the \mock namespace is GENIUS](https://twitter.com/quadhome/status/324070821830205440)
 * [Honnêtement atoum ca envoie.](https://twitter.com/timbarray/status/327046144649744384)
+* [J’avoue que je trouve cet outil 1000 fois plus pratique que PHPUnit, que ce soit en terme de temps d’installation ou en terme d’utilisation](http://www.croes.org/gerald/blog/testez-votre-code-avec-atoum/558/)
