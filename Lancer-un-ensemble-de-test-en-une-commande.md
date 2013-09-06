@@ -6,7 +6,7 @@ L'une des façon de parvenir à ce résultat est d'ajouter le code suivant dans 
 ``` php
 <?php
 
-$runner->addTestDirectory('path/to/unit/tests/directory');
+$runner->addTestFromDirectory('path/to/unit/tests/directory');
 ```
 Cependant, cette méthode présente l'inconvénient de déclencher l'exécution des tests compris dans le répertoire sélectionné même lorsque l'utilisateur demande l'exécution d'un fichier de test spécifique ou d'un répertoire de tests spécifique.  
 Ainsi, avec le fichier de configuration `.atoum.php` défini ci-dessus, la commande suivante entrainera l'exécution des tests contenus dans le fichier `path/to/specific/test/file.php` ainsi que ceux contenus dans `path/to/unit/tests/directory` :
