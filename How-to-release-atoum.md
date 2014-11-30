@@ -18,7 +18,7 @@ atoum version DEVELOPMENT-1.0.0 by Frédéric Hardy (phar:///private/tmp/mageekg
 $ php /tmp/mageekguy.atoum.phar --test-it
 ```
 
-## Attach the Phar to the github release as atoum.phar
+**Attach the Phar to the github release as atoum.phar**
 
 ## Generate stubs
 
@@ -30,4 +30,4 @@ $ bin/generate
 $ zip -r stubs stubs
 ```
 
-## Attach the zip to the github release as atoum.stubs.zip
+**Attach the zip to the github release as atoum.stubs.zip**
