@@ -1,1 +1,0 @@
-http://docs.atoum.org/fr/chapitre2.html#Le-mode-debug
