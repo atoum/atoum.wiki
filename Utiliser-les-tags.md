@@ -1,1 +1,0 @@
-http://docs.atoum.org/fr/chapitre3.html#Tags
