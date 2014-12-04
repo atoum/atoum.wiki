@@ -1,1 +1,0 @@
-http://docs.atoum.org/fr/chapitre1.html#Sublime-Text-2
