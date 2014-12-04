@@ -1,1 +1,0 @@
-http://docs.atoum.org/fr/chapitre4.html#Utilisation-avec-Symfony-2
