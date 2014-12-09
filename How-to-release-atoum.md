@@ -3,9 +3,9 @@
 ```sh
 $ bin/atoum --test-it
 
-$ php atoum/scripts/git/pusher     # To push a patch release from the current branch
-$ php atoum/scripts/git/pusher -mr # To push a minor release from the current branch
-$ php atoum/scripts/git/pusher -MR # To push a major release from the current branch
+$ php atoum/scripts/git/pusher.php     # To push a patch release from the current branch
+$ php atoum/scripts/git/pusher.php -mr # To push a minor release from the current branch
+$ php atoum/scripts/git/pusher.php -MR # To push a major release from the current branch
 ```
 
 ## Build the phar
