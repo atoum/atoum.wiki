@@ -7,9 +7,9 @@ Update the `CHANGELOG` to “close” the `dev-master` title. Typically, we just
 ```sh
 $ bin/atoum --test-it
 
-$ php atoum/scripts/git/pusher.php     # To push a patch release from the current branch
-$ php atoum/scripts/git/pusher.php -mr # To push a minor release from the current branch
-$ php atoum/scripts/git/pusher.php -MR # To push a major release from the current branch
+$ php scripts/git/pusher.php     # To push a patch release from the current branch
+$ php scripts/git/pusher.php -mr # To push a minor release from the current branch
+$ php scripts/git/pusher.php -MR # To push a major release from the current branch
 ```
 
 ## Build the phar
