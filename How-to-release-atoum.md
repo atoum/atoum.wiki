@@ -14,6 +14,8 @@ $ php scripts/git/pusher.php -MR # To push a major release from the current bran
 
 ## Build the phar
 
+:warning: You can skip this section. We keep it for history but this is automatically done by Travis now. Please, see https://github.com/atoum/atoum/pull/505.
+
 ```sh
 $ php -dphar.readonly=Off scripts/phar/generator.php -d /tmp
 $ php /tmp/atoum.phar -v
