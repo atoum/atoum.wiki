@@ -37,3 +37,8 @@ $ zip -r stubs stubs
 ```
 
 **Attach the zip to the github release as atoum.stubs.zip**
+
+## Milestone
+Close the milestone corresponding to the released version and create a new milestone for the next planned release.
+
+Check if it keep any issues/PRs open for the closed milestone, and affect it to the new milestone
