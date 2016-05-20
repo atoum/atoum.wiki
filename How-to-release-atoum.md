@@ -2,6 +2,8 @@
 
 Update the `CHANGELOG` to “close” the `dev-master` title. Typically, we just have to add a title with the tag name just below the `# dev-master` title.
 
+*No need to commit this file, it will done with the pusher script*
+
 ## Create and push a branch
 
 **Only for major and minor version, not for release**
