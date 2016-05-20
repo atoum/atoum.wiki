@@ -48,3 +48,7 @@ $ zip -r stubs stubs
 Close the milestone corresponding to the released version and create a new milestone for the next planned release.
 
 Check if it keep any issues/PRs open for the closed milestone, and affect it to the new milestone
+
+## Create a new release
+
+Go [here](https://github.com/atoum/atoum/releases/new) and create a new release
