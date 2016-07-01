@@ -6,7 +6,7 @@ Update the `CHANGELOG` to “close” the `dev-master` title. Typically, we just
 
 ## Create and push a branch
 
-**Only for major and minor version, not for release**
+**Only for major and minor version, not for patch**
 
 ## Create and push a tag
 
