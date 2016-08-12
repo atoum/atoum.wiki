@@ -34,6 +34,8 @@ $ php /tmp/atoum.phar --test-it
 
 ## Generate stubs
 
+:warning: You can skip this section.
+
 ```sh
 $ git clone https://github.com/atoum/atoum-stub-generator
 $ cd atoum-stub-generator
