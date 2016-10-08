@@ -1,21 +1,59 @@
 ## Before tagging
 
-Update the `CHANGELOG` to “close” the `dev-master` title. Typically, we just have to add a title with the tag name just below the `# dev-master` title.
+Checkout the branch you want to tag and run the unit test suite: 
 
-*No need to commit this file, it will done with the pusher script*
+```sh
+bin/atoum --test-it
+```
+
+## Tagging the release
+
+### Beta release
+
+If the last tagged release was a stable one, run one of the following commands depending on the type of release you want to tag:
+
+```sh
+php scripts/git/pusher.php -B     # To push a beta patch release from the current branch
+php scripts/git/pusher.php -B -mr # To push a beta minor release from the current branch
+php scripts/git/pusher.php -B -MR # To push a beta major release from the current branch
+```
+
+If the last tagged release was a beta one, run the following command to increment the beta number:
+
+```sh
+php scripts/git/pusher.php -B
+```
+
+### Stable release
+
+If the last tagged release was a stable one, run one of the following commands depending on the type of release you want to tag:
+
+```sh
+php scripts/git/pusher.php     # To push a patch release from the current branch
+php scripts/git/pusher.php -mr # To push a minor release from the current branch
+php scripts/git/pusher.php -MR # To push a major release from the current branch
+```
+
+If the last tagged release was a beta one, run the following command to increment the beta number:
+
+```sh
+php scripts/git/pusher.php
+```
 
 ## Create and push a branch
 
 **Only for major and minor version, not for patch**
 
-## Create and push a tag
+If you just tagged a minor release (e.g the `2.9.0`):
 
 ```sh
-$ bin/atoum --test-it
+git checkout -b 2.9.x origin/2.9.0
+```
 
-$ php scripts/git/pusher.php     # To push a patch release from the current branch
-$ php scripts/git/pusher.php -mr # To push a minor release from the current branch
-$ php scripts/git/pusher.php -MR # To push a major release from the current branch
+If you just tagged a major release (e.g the `3.0.0`):
+
+```sh
+git checkout -b 3.x origin/3.0.0
 ```
 
 ## Build the phar
@@ -32,24 +70,11 @@ $ php /tmp/atoum.phar --test-it
 
 **Attach the Phar to the github release as atoum.phar**
 
-## Generate stubs
-
-:warning: You can skip this section.
-
-```sh
-$ git clone https://github.com/atoum/atoum-stub-generator
-$ cd atoum-stub-generator
-$ composer install
-$ bin/generate
-$ zip -r stubs stubs
-```
-
-**Attach the zip to the github release as atoum.stubs.zip**
-
 ## Milestone
+
 Close the milestone corresponding to the released version and create a new milestone for the next planned release.
 
-Check if it keep any issues/PRs open for the closed milestone, and affect it to the new milestone
+Check if there are any issues/PRs open for the closed milestone, and affect it to the new milestone
 
 ## Create a new release
 
